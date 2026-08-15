@@ -23,7 +23,12 @@
 	fileSystems."/mnt/storage" = {
 		device = "/dev/disk/by-uuid/96125C2D125C1519";
 		fsType = "ntfs3";
-		options = [ "rw" ];
+		options = [ 
+			"rw"
+			"uid=1000"
+			"gid=100"
+			"umask=022"
+		 ];
 	};
 
 	fileSystems."/mnt/backup" = {

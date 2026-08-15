@@ -3,7 +3,7 @@
 	imports = [
 		./modules/hm-desktop.nix
 		./modules/hm-browser.nix
-		#./modules/hm-apps.nix
+		./modules/hm-apps.nix
 		#./modules/hm-gaming.nix
 		#./modules/hm-streaming.nix
 	];

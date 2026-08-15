@@ -1,6 +1,5 @@
 { config, pkgs, ... }:
 {
-	programs.sway.enable = true;
 	# SwayFX itself is installed in home-manager hm-desktop.nix
 	# This is underlying infrastructure
 

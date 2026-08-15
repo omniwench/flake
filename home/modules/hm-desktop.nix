@@ -50,6 +50,8 @@
 	# Sway
 	wayland.windowManager.sway = {
 		enable = true;
+	#	package = pkgs.swayfx;
+	#	checkConfig = false;
 		config = {
 			modifier = "Mod4";
 			terminal = "ghostty";
@@ -97,6 +99,30 @@
 			exec swayidle -w timeout 300 'swaylock -f' timeout 600 'swaymsg "output * dpms off"' resume 'swaymsg "output * dpms on"'
 			exec wl-paste --watch cliphist store
 			exec swaybg -o "*" -i /home/omniwench/Pictures/Walls/wallpaper.png -m stretch
+
+			# window appearance
+	#		default_border pixel 2
+	#		default_floatomg_border pixel 2
+	#		gaps inner 8
+	#		gaps outer 4
+	#		smart_on
+
+	#		# gruvbox themed borders
+	#		client.focused 			#b8bb6 #282828 #ebdbb2 #b8bb26 #b8bb26
+	#		client.focused_inactive		#504945 #282828 #a89984 #504945 #504945
+	#		client.unfocused		#3c3836 #282828 #a89984 #3c3836 #3c3836
+	#		client.urgent			#fb4934 #282828 #fbf1c7 #fb4934 #fb4934
+
+	#		# swayfx
+	#		blur enable
+	#		blur_xray disable
+	#		blur_passes 2
+	#		blur_radius 5
+
+	#		corner_radius 8
+	#		shadows enable
+	#		shadow_blur_radius 20
+	#		shadow_color #00000070
 		'';
 	};
 	programs.waybar = {
