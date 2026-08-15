@@ -57,7 +57,6 @@
 
 			seat."*".xcursor_theme = "Bibata-Modern-Classic 24";
 			
-		#	output."*".bg = "~/Pictures/wallpaper.jpg fill";
 			output = {
 				"DP-1" = {
 					position = "1920,0";
@@ -97,6 +96,7 @@
 		extraConfig = ''
 			exec swayidle -w timeout 300 'swaylock -f' timeout 600 'swaymsg "output * dpms off"' resume 'swaymsg "output * dpms on"'
 			exec wl-paste --watch cliphist store
+			exec swaybg -o "*" -i /home/omniwench/Pictures/Walls/wallpaper.png -m stretch
 		'';
 	};
 	programs.waybar = {
