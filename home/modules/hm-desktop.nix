@@ -56,7 +56,10 @@
 			modifier = "Mod4";
 			terminal = "ghostty";
 			menu = "wofi --show drun";
+			floating_modifier - "Mod4 normal";
 
+			window.titlebar = false;
+			
 			seat."*".xcursor_theme = "Bibata-Modern-Classic 24";
 			
 			output = {
