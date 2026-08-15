@@ -1,0 +1,25 @@
+{ config, pkgs, ... }:
+{
+	programs.firefox = {
+		enable = true;
+
+		profiles.default = {
+			isDefault = true;
+
+			search = {
+				force = true;
+				default = "Google";
+			};
+			extraConfig =
+				(builtins.readFile (pkgs.fetchurl {
+					url = "https://raw.githubusercontent.com/arkenfox/user.js/master/user.js";
+					sha256 = "";
+				}))
+					+ ''
+					// Local Overrides
+					// Keep password manager disabled in favor of bitwarden
+					user_pref("signon.rememberSignons", false);
+				'';
+		};
+	};
+}
