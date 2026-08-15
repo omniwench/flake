@@ -8,7 +8,7 @@
 
 			search = {
 				force = true;
-				default = "Google";
+				default = "google";
 			};
 			extraConfig =
 				(builtins.readFile (pkgs.fetchurl {
