@@ -56,7 +56,7 @@
 			modifier = "Mod4";
 			terminal = "ghostty";
 			menu = "wofi --show drun";
-			floating_modifier - "Mod4 normal";
+			floating.modifier = "Mod4";
 
 			window.titlebar = false;
 			

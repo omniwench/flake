@@ -1,7 +1,6 @@
 { config, pkgs, pkgs-unstable, ... }:
 {
 	home.packages = with pkgs; [
-		vesktop
 		spotify
 		obsidian
 		bitwarden-desktop
@@ -9,4 +8,11 @@
 	] ++ [
 		pkgs-unstable.claude-code
 	];
+	programs.vesktop = {
+		enable = true;
+		vencord.settings = {
+			autoUpdate = true;
+			autoUpdateNotification = true;
+		};
+	};
 }

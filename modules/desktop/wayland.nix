@@ -10,5 +10,6 @@
 		SDL_VIDEODRIVER = "wayland";
 		XCURSOR_THEME = "Bibata_Modern_Classic";
 		XCURSOR_SIZE = "24";
+		WLR_NO_HARDWARE_CURSORS = "1";
 	};
 }
