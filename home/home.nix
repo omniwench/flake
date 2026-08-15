@@ -1,7 +1,7 @@
 { config, pkgs, pkgs-unstable, ... }:
 {
 	imports = [
-		#./modules/hm-desktop.nix
+		./modules/hm-desktop.nix
 		#./modules/hm-browser.nix
 		#./modules/hm-apps.nix
 		#./modules/hm-gaming.nix
