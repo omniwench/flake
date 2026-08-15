@@ -13,7 +13,7 @@
 			extraConfig =
 				(builtins.readFile (pkgs.fetchurl {
 					url = "https://raw.githubusercontent.com/arkenfox/user.js/master/user.js";
-					sha256 = "";
+					sha256 = "sha256-5KszxpFImRdc9wNeDlei1/CKyIfY+VfxGZ5+Sbvn4z4=";
 				}))
 					+ ''
 					// Local Overrides
