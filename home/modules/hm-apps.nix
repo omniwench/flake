@@ -4,7 +4,7 @@
 		vesktop
 		spotify
 		obsidian
-		bitwarden
+		bitwarden-desktop
 		qbittorrent
 	] ++ [
 		pkgs-unstable.claude-code
