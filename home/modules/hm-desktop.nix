@@ -4,7 +4,7 @@
 		pcmanfm
 		wofi
 		swaybg
-		swaync
+		swaynotificationcenter
 		swaylock
 		swayidle
 		swayosd
@@ -35,7 +35,7 @@
 	
 	qt = {
 		enable = true;
-		platformTHeme.name = "gtk";
+		platformTheme.name = "gtk";
 		style.name = "adwaita-dark";
 	};
 
@@ -50,7 +50,7 @@
 	wayland.windowManager.sway = {
 		enable = true;
 		config = {
-			modifer = "Mod4";
+			modifier = "Mod4";
 			terminal = "foot";
 			menu = "wofi --show drun";
 
@@ -66,7 +66,7 @@
 				"${mod}+shift+q"= "kill";
 				"${mod}+shift+c" = "reload";
 				"${mod}+shift+e" = "exec swaynag -t warning -m 'Exit sway?' -B 'Yes' 'swaymsg exit'";
-				"${mod}+1" = "exec swaylock";
+				"${mod}+l" = "exec swaylock";
 
 				"${mod}+1" = "workspace number 1";
 				"${mod}+2" = "workspace number 2";
@@ -90,7 +90,7 @@
 	};
 	programs.waybar = {
 		enable = true;
-		settings {
+		settings =  {
 			mainBar = {
 				layer = "top";
 				position = "top";
