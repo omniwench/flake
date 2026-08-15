@@ -5,6 +5,7 @@
 		obsidian
 		bitwarden-desktop
 		qbittorrent
+		file-roller
 	] ++ [
 		pkgs-unstable.claude-code
 	];
