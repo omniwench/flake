@@ -14,6 +14,7 @@
 		slurp
 		seahorse
 		pavucontrol
+		libnotify
 	];
 
 	gtk = {
@@ -56,7 +57,7 @@
 
 			seat."*".xcursor_theme = "Bibata-Modern-Classic 24";
 			
-			output."*".bg = "~/Pictures/wallpaper.jpg fill";
+		#	output."*".bg = "~/Pictures/wallpaper.jpg fill";
 
 			keybindings = let
 				mod = "Mod4";
@@ -90,6 +91,7 @@
 	};
 	programs.waybar = {
 		enable = true;
+		systemd.enable = true;
 		settings =  {
 			mainBar = {
 				layer = "top";
@@ -126,6 +128,11 @@
 				color: #ebdbb2;
 			}
 		'';
+	};
+	services.swaync = {
+		enable = true;
+		settings = {};
+		style = "";
 	};
 
 	# Ghostty Terminal
