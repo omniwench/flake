@@ -14,5 +14,6 @@
 		
 		open = true; # NVIDIA open kernel module
 		modesetting.enable = true;
+		nvidiaSettings = true;
 	};
 }

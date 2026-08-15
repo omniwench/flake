@@ -52,17 +52,27 @@
 		enable = true;
 		config = {
 			modifier = "Mod4";
-			terminal = "foot";
+			terminal = "ghostty";
 			menu = "wofi --show drun";
 
 			seat."*".xcursor_theme = "Bibata-Modern-Classic 24";
 			
 		#	output."*".bg = "~/Pictures/wallpaper.jpg fill";
+			output = {
+				"DP-1" = {
+					position = "1920,0";
+					resolution = "1920x1080";
+				};
+				"HDMI-A-1" = {
+					position = "0,0";
+					resolution = "1920x1080";
+				};
+			};
 
 			keybindings = let
 				mod = "Mod4";
 			in {
-				"${mod}+Return" = "exec foot";
+				"${mod}+Return" = "exec ghostty";
 				"${mod}+d" = "exec wofi --show drun";
 				"${mod}+shift+q"= "kill";
 				"${mod}+shift+c" = "reload";
@@ -139,7 +149,7 @@
 	programs.ghostty = {
 		enable = true;
 		settings = {
-			theme = "gruvbox-dark";
+			theme = "Gruvbox Material Dark";
 			font-family = "JetBrainsMono Nerd Font";
 			font-size = 11;
 		};
