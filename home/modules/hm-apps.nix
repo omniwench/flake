@@ -5,7 +5,7 @@
 		obsidian
 		bitwarden-desktop
 		qbittorrent
-		file-roller
+		tmux
 	];
 	programs.vesktop = {
 		enable = true;

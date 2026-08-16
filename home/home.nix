@@ -33,11 +33,31 @@
 			nixcd = "cd /home/omniwench/nixos-dotfiles";
 		};
 	};
-
+	# Starship configuration
 	programs.starship = {
 		enable = true;
 		enableZshIntegration = true;
 		settings = {};
+	};
+
+	# Helix Editor Config
+	programs.helix = {
+		enable = true;
+		settings = {
+			theme = "nord";  # confirm exact name via `hx --health` themes list once installed, or `nixos-33-hex`/etc alternatives
+			editor = {
+				line-number = "relative";
+				cursorline = true;
+				indent-guides.render = true;
+			};
+		};
+
+		languages.language = [
+			{
+				name = "nix";
+				auto-format = true;
+			}
+		];
 	};
 
 	# XDG user directories

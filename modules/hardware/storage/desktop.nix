@@ -21,14 +21,9 @@
 	# UUIDsm only obtainable after post-install via `blkid` - fill in once partitioned
 
 	fileSystems."/mnt/storage" = {
-		device = "/dev/disk/by-uuid/96125C2D125C1519";
-		fsType = "ntfs3";
-		options = [ 
-			"rw"
-			"uid=1000"
-			"gid=100"
-			"umask=022"
-		 ];
+		device = "/dev/disk/by-uuid/d8511e86-6a0f-4db6-b14f-4a758af22e63";
+		fsType = "btrfs";
+		options = [ "compress=zstd" "autodefrag" ];
 	};
 
 	fileSystems."/mnt/backup" = {
