@@ -51,7 +51,7 @@
 	wayland.windowManager.sway = {
 		enable = true;
 	#	package = pkgs.swayfx;
-	#	checkConfig = false;
+		checkConfig = false;
 		config = {
 			modifier = "Mod4";
 			terminal = "ghostty";
@@ -72,11 +72,11 @@
 					resolution = "1920x1080";
 				};
 			};		
-#			output = {
-#				"*" = {
-#					bg = "/home/omniwench/Pictures/Walls/ign_evening.png fill";
-#				};
-#			};
+			output = {
+				"*" = {
+					bg = "/home/omniwench/Pictures/Walls/ign_evening.png fill";
+				};
+			};
 
 			keybindings = let
 				mod = "Mod4";
