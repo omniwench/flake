@@ -17,11 +17,10 @@
 	console.keyMap = "us";
 	
 	fonts.packages = with pkgs; [
-		jetbrains-mono
 		noto-fonts
 		noto-fonts-cjk-sans
 		noto-fonts-color-emoji
-		nerd-fonts.jetbrains-mono
+		nerd-fonts.fira-code
 	];
 	
 	fonts.fontconfig.enable = true;
