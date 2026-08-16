@@ -24,7 +24,7 @@
 	# Keyring
 	services.gnome.gnome-keyring.enable = true;
 	security.pam.services.swaylock = {};
-	security.pam.services.login.enableGnomeKeyring = true;
+	security.pam.services.greetd.enableGnomeKeyring = true;
 
 	# Low Level System Packages
 	environment.systemPackages = with pkgs; [

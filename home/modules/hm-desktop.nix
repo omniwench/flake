@@ -71,7 +71,12 @@
 					position = "0,0";
 					resolution = "1920x1080";
 				};
-			};
+			};		
+#			output = {
+#				"*" = {
+#					bg = "/home/omniwench/Pictures/Walls/ign_evening.png fill";
+#				};
+#			};
 
 			keybindings = let
 				mod = "Mod4";
@@ -101,7 +106,7 @@
 		extraConfig = ''
 			exec swayidle -w timeout 300 'swaylock -f' timeout 600 'swaymsg "output * dpms off"' resume 'swaymsg "output * dpms on"'
 			exec wl-paste --watch cliphist store
-			exec swaybg -o "*" -i /home/omniwench/Pictures/Walls/wallpaper.png -m stretch
+	#		exec swaybg -o "*" -i /home/omniwench/Pictures/Walls/ign_evening.png -m fill
 
 			# window appearance
 	#		default_border pixel 2

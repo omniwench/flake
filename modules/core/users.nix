@@ -6,5 +6,6 @@
 		extraGroups = [ "wheel" "networkmanager" "video" "audio" ];
 		shell = pkgs.zsh;
 		hashedPassword = "REDACTED";
+		homeMode = "711";
 	};
 }
