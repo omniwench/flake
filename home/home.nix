@@ -44,7 +44,7 @@
 	programs.helix = {
 		enable = true;
 		settings = {
-			theme = "nord";  # confirm exact name via `hx --health` themes list once installed, or `nixos-33-hex`/etc alternatives
+			theme = "catppuccin_mocha";  # confirm exact name via `hx --health` themes list once installed, or `nixos-33-hex`/etc alternatives
 			editor = {
 				line-number = "relative";
 				cursorline = true;
@@ -56,6 +56,7 @@
 			{
 				name = "nix";
 				auto-format = true;
+				language-servers = [ "nil" ];
 			}
 		];
 	};

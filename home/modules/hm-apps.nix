@@ -6,6 +6,7 @@
 		bitwarden-desktop
 		qbittorrent
 		tmux
+		nil
 	];
 	programs.vesktop = {
 		enable = true;
