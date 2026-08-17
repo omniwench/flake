@@ -30,7 +30,7 @@
         theme = "catppuccin-mocha-light-cursors";
         size = 24;
       };
-      wallpaper = "/home/omniwench/Pictures/Walls/wallpaper.png";
+      wallpaper = "/home/omniwench/Pictures/Walls/nord_bridge.png";
     };
 
     panels = [
