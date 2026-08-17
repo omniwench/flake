@@ -1,6 +1,6 @@
 { config, pkgs, ... }:
 {
-  # --- Steam ---
+  # Steam
   programs.steam = {
     enable = true;
     remotePlay.openFirewall = true;
@@ -8,15 +8,19 @@
     gamescopeSession.enable = true;
   };
 
-  # --- Performance ---
+  # Performance
   programs.gamemode.enable = true;
 
-  # --- Compatibility / utilities ---
+  # Controller Compatability
+  hardware.steam-hardware.enable = true;
+
+  # Compatability + Packages
   environment.systemPackages = with pkgs; [
     mangohud
     gamescope
     protonup-qt
-    wineWowPackages.stable
+    wineWow64Packages.stable
     winetricks
+    vulkan-tools
   ];
 }

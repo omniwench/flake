@@ -41,6 +41,20 @@
     ];
   };
 
+  fileSystems."/home/omniwench/Games" = {
+    device = "/dev/mapper/cryptroot";
+    fsType = "btrfs";
+    options = [
+      "subvol=@games"
+      "compress=zstd"
+      "noatime"
+    ];
+  };
+
+  systemd.tmpfiles.rules = [
+    "d /home/omniwench/Games 0755 omniwench users -"
+  ];
+
   # Snapper Configuration
 
   services.snapper.configs.root = {
