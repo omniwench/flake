@@ -15,14 +15,14 @@
     ../../modules/hardware/goxlr.nix
     ../../modules/hardware/storage/desktop.nix
     ../../modules/services/backup.nix
+    ../../modules/gaming.nix
 
     # Not yet written - uncomment as each is created
-    #		../../modules/gaming.nix
     #		../../modules/services/vpn.nix
     #		../../modules/services/sync.nix
   ];
 
-  networking.hostName = "ow_desktop";
+  networking.hostName = "ow-desktop";
 
   system.stateVersion = "26.05";
 }

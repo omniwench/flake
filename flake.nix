@@ -1,56 +1,66 @@
 {
-	description = "Omniwench NixOS Configuration";
-	
-	inputs = {
-		nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
-		nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
+  description = "Omniwench NixOS Configuration";
 
-		home-manager = {
-			url = "github:nix-community/home-manager/release-26.05";
-			inputs.nixpkgs.follows = "nixpkgs";
-		};
-		plasma-manager = {
-			url = "github:nix-community/plasma-manager";
-			inputs.nixpkgs.follows = "nixpkgs";
-			inputs.home-manager.follows = "home-manager";
-		};
-		sops-nix = {
-			url = "github:Mic92/sops-nix";
-			inputs.nixpkgs.follows = "nixpkgs";
-		};
-	};
+  inputs = {
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-	outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, plasma-manager, sops-nix, ... }:
-		let
-			system = "x86_64-linux";
+    home-manager = {
+      url = "github:nix-community/home-manager/release-26.05";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    plasma-manager = {
+      url = "github:nix-community/plasma-manager";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.home-manager.follows = "home-manager";
+    };
+    sops-nix = {
+      url = "github:Mic92/sops-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+  };
 
-			pkgs-unstable = import nixpkgs-unstable {
-				inherit system;
-				config.allowUnfree = true;
-			};
+  outputs =
+    {
+      self,
+      nixpkgs,
+      nixpkgs-unstable,
+      home-manager,
+      plasma-manager,
+      sops-nix,
+      ...
+    }:
+    let
+      system = "x86_64-linux";
 
-			mkHost = hostname: nixpkgs.lib.nixosSystem {
-				inherit system;
-				specialArgs = { inherit pkgs-unstable; };
-				modules = [
-					./hosts/${hostname}/configuration.nix
-					sops-nix.nixosModules.sops
-					home-manager.nixosModules.home-manager
-					{
-						home-manager.useGlobalPkgs = true;
-						home-manager.useUserPackages = true;
-						home-manager.extraSpecialArgs = { inherit pkgs-unstable; };
-						home-manager.sharedModules = [ plasma-manager.homeManagerModules.plasma-manager ];
-						home-manager.users.omniwench = import ./home/home.nix;
-					}
-				];
-			};
-		in
-		{
-		nixosConfigurations = {
-				ow_desktop = mkHost "ow_desktop";
-			#	ow_laptop = mkHost "ow_laptop";
-			};
-		};
+      pkgs-unstable = import nixpkgs-unstable {
+        inherit system;
+        config.allowUnfree = true;
+      };
+
+      mkHost =
+        hostname:
+        nixpkgs.lib.nixosSystem {
+          inherit system;
+          specialArgs = { inherit pkgs-unstable; };
+          modules = [
+            ./hosts/${hostname}/configuration.nix
+            sops-nix.nixosModules.sops
+            home-manager.nixosModules.home-manager
+            {
+              home-manager.useGlobalPkgs = true;
+              home-manager.useUserPackages = true;
+              home-manager.extraSpecialArgs = { inherit pkgs-unstable; };
+              home-manager.sharedModules = [ plasma-manager.homeManagerModules.plasma-manager ];
+              home-manager.users.omniwench = import ./home/home.nix;
+            }
+          ];
+        };
+    in
+    {
+      nixosConfigurations = {
+        ow-desktop = mkHost "ow-desktop";
+        #	ow-laptop = mkHost "ow-laptop";
+      };
+    };
 }
-	
