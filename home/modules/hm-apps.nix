@@ -6,19 +6,22 @@
 }:
 {
   home.packages = with pkgs; [
+    discord
     spotify
     obsidian
-    bitwarden-desktop
     qbittorrent
     tmux
     nil
     restic
+    file
   ];
-  programs.vesktop = {
-    enable = true;
-    vencord.settings = {
-      autoUpdate = true;
-      autoUpdateNotification = true;
-    };
+
+  xdg.desktopEntries.obsidian = {
+    name = "Obsidian";
+    genericName = "Knowledge Base";
+    exec = "obsidian %u";
+    icon = "obsidian";
+    type = "Application";
+    categories = [ "Office" ];
   };
 }

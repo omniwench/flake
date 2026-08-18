@@ -10,16 +10,15 @@
     cliphist
     grim
     slurp
-    zip
-    unzip
     utterly-nord-plasma
     nordzy-cursor-theme
-    catppuccin-cursors.mochaLight
+    catppuccin-cursors.mochaDark
   ];
 
-  # KDE Plasma configuration
+  # KDE Plasma Configuration
   programs.plasma = {
     enable = true;
+
     configFile."ksmserverrc"."General"."loginMode" = "emptySession";
 
     workspace = {
@@ -27,48 +26,63 @@
       colorScheme = "CatppuccinMocha";
       iconTheme = "breeze-dark";
       cursor = {
-        theme = "catppuccin-mocha-light-cursors";
+        theme = "catppuccin-mocha-dark-cursors";
         size = 24;
       };
-      wallpaper = "/home/omniwench/Pictures/Walls/nord_bridge.png";
     };
 
-    panels = [
-      {
-        location = "bottom";
-        screen = 0; # adjust once we confirm which screen index is your "other" monitor
-        widgets = [
+    panels =
+      let
+        launchers = [
+          "applications:org.kde.dolphin.desktop"
+          "applications:firefox.desktop"
+          "applications:discord.desktop"
+
+          "applications:steam.desktop"
+          "applications:xivlauncher.desktop"
+        ];
+
+        sharedWidgets = [
           "org.kde.plasma.kickoff"
           {
             name = "org.kde.plasma.icontasks";
             config = {
               General = {
-                launchers = "applications:org.kde.dolphin.desktop,applications:firefox.desktop";
+                launchers = builtins.concatStringsSep "," launchers;
+                showOnlyCurrentScreen = false;
               };
             };
           }
           "org.kde.plasma.marginsseparator"
+          "org.kde.plasma.panelspacer"
           {
             name = "org.kde.plasma.systemtray";
             config = {
               General = {
                 extraItems = "org.kde.plasma.networkmanagement";
-                hiddenItems = "org.kde.plasma.clipboard,org.kde.plasma.notifications,org.kde.plasma.battery,org.kde.plasma.mediacontroller";
+                hiddenItems =
+                  "org.kde.plasma.clipboard,"
+                  + "org.kde.plasma.notifications,"
+                  + "org.kde.plasma.battery,"
+                  + "org.kde.plasma.mediacontroller";
               };
             };
           }
           "org.kde.plasma.digitalclock"
         ];
-      }
-      {
-        location = "bottom";
-        screen = 1;
-        widgets = [
-          "org.kde.plasma.panelspacer"
-          "org.kde.plasma.digitalclock"
-        ];
-      }
-    ];
+      in
+      [
+        {
+          location = "bottom";
+          screen = 0;
+          widgets = sharedWidgets;
+        }
+        {
+          location = "bottom";
+          screen = 1;
+          widgets = sharedWidgets;
+        }
+      ];
 
     # Keyboard Shortcuts
     hotkeys.commands."launch-ghostty" = {
@@ -78,7 +92,7 @@
     };
   };
 
-  #QT Configuration
+  # QT Configuration
   qt = {
     enable = true;
     style.name = "breeze";
