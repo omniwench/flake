@@ -24,6 +24,7 @@
   };
 
   imports = [
+    ./niri.nix
     ./portals.nix
     ./audio.nix
     ./bluetooth.nix

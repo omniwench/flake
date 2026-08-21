@@ -2,6 +2,7 @@
   config,
   pkgs,
   pkgs-unstable,
+  inputs,
   ...
 }:
 {
@@ -13,6 +14,9 @@
     #./modules/hm-streaming.nix
     ./modules/hm-helix.nix
     ./modules/hm-terminal.nix
+
+    # Imports from flake
+    inputs.noctalia.homeModules.default
   ];
 
   # Home Manager Identity
