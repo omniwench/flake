@@ -8,6 +8,7 @@
 {
   imports = [
     ./modules/hm-desktop.nix
+    ./modules/hm-noctalia.nix
     ./modules/hm-browser.nix
     ./modules/hm-apps.nix
     ./modules/hm-gaming.nix
