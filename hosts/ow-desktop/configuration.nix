@@ -15,7 +15,7 @@
     ../../modules/hardware/goxlr.nix
     ../../modules/hardware/storage/desktop.nix
     ../../modules/services/backup.nix
-    ../../modules/gaming.nix
+    ../../modules/gaming
 
     # Not yet written - uncomment as each is created
     #		../../modules/services/vpn.nix
