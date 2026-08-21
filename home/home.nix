@@ -11,7 +11,7 @@
     ./modules/hm-apps.nix
     ./modules/hm-gaming.nix
     #./modules/hm-streaming.nix
-    ./modules/helix.nix
+    ./modules/hm-helix.nix
     ./modules/hm-terminal.nix
   ];
 
