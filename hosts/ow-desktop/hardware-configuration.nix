@@ -14,38 +14,35 @@
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/mapper/cryptroot";
+    { device = "/dev/disk/by-uuid/df319c7b-587a-4513-ba51-504cdc317d0f";
       fsType = "btrfs";
-      options = [ "subvol=@" "compress=zstd" ];
+      options = [ "subvol=@" ];
     };
 
-  boot.initrd.luks.devices."cryptroot".device = "/dev/disk/by-uuid/91f16da1-d13e-4ceb-8895-4c74b6ec5a56";
-
   fileSystems."/home" =
-    { device = "/dev/mapper/cryptroot";
+    { device = "/dev/disk/by-uuid/df319c7b-587a-4513-ba51-504cdc317d0f";
       fsType = "btrfs";
-      options = [ "subvol=@home" "compress=zstd" ];
+      options = [ "subvol=@home" ];
     };
 
   fileSystems."/nix" =
-    { device = "/dev/mapper/cryptroot";
+    { device = "/dev/disk/by-uuid/df319c7b-587a-4513-ba51-504cdc317d0f";
       fsType = "btrfs";
-      options = [ "subvol=@nix" "compress=zstd" ];
+      options = [ "subvol=@nix" ];
     };
 
   fileSystems."/.snapshots" =
-    { device = "/dev/mapper/cryptroot";
+    { device = "/dev/disk/by-uuid/df319c7b-587a-4513-ba51-504cdc317d0f";
       fsType = "btrfs";
-      options = [ "subvol=@snapshots" "compress=zstd" ];
+      options = [ "subvol=@snapshots" ];
     };
 
   fileSystems."/boot" =
     { device = "/dev/disk/by-uuid/9500-0616";
       fsType = "vfat";
-      options = [ "fmask=0077" "dmask=0077" ];
+      options = [ "fmask=0022" "dmask=0022" ];
     };
 
-	# /swap is declared inside modules/hardware/storage/desktop.nix
   swapDevices = [ ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
