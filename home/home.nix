@@ -8,6 +8,7 @@
 {
   imports = [
     ./modules/hm-desktop.nix
+    ./modules/hm-niri.nix
     ./modules/hm-noctalia.nix
     ./modules/hm-browser.nix
     ./modules/hm-apps.nix
@@ -17,6 +18,7 @@
     ./modules/hm-terminal.nix
 
     # Imports from flake
+    inputs.niri.homeModules.niri
     inputs.noctalia.homeModules.default
   ];
 
