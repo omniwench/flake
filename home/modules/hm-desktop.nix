@@ -36,7 +36,7 @@
         launchers = [
           "applications:org.kde.dolphin.desktop"
           "applications:firefox.desktop"
-          "applications:discord.desktop"
+          "applications:vesktop.desktop"
 
           "applications:steam.desktop"
           "applications:xivlauncher.desktop"
@@ -97,17 +97,5 @@
     enable = true;
     style.name = "breeze";
     platformTheme.name = "kde";
-  };
-
-  # Ghostty Configuration
-  programs.ghostty = {
-    enable = true;
-    settings = {
-      theme = "Catppuccin Mocha";
-      font-family = "FiraCode Nerd Font";
-      font-size = 12;
-      background-opacity = 0.65;
-      background-blur = true;
-    };
   };
 }

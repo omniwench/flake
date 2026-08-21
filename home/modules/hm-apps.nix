@@ -6,7 +6,6 @@
 }:
 {
   home.packages = with pkgs; [
-    discord
     spotify
     obsidian
     qbittorrent
@@ -23,5 +22,13 @@
     icon = "obsidian";
     type = "Application";
     categories = [ "Office" ];
+  };
+
+  programs.vesktop = {
+    enable = true;
+    vencord.settings = {
+      autoUpdate = true;
+      autoUpdateNotification = true;
+    };
   };
 }

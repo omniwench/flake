@@ -11,6 +11,8 @@
     ./modules/hm-apps.nix
     ./modules/hm-gaming.nix
     #./modules/hm-streaming.nix
+    ./modules/helix.nix
+    ./modules/ghostty.nix
   ];
 
   # Home Manager Identity
@@ -43,27 +45,6 @@
     enable = true;
     enableZshIntegration = true;
     settings = { };
-  };
-
-  # Helix Editor Config
-  programs.helix = {
-    enable = true;
-    settings = {
-      theme = "catppuccin_mocha"; # confirm exact name via `hx --health` themes list once installed, or `nixos-33-hex`/etc alternatives
-      editor = {
-        line-number = "relative";
-        cursorline = true;
-        indent-guides.render = true;
-      };
-    };
-
-    languages.language = [
-      {
-        name = "nix";
-        auto-format = true;
-        language-servers = [ "nil" ];
-      }
-    ];
   };
 
   # XDG user directories
