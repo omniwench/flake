@@ -10,6 +10,7 @@
     cliphist
     grim
     slurp
+    tree
     utterly-nord-plasma
     nordzy-cursor-theme
     catppuccin-cursors.mochaDark

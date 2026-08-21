@@ -10,4 +10,9 @@
       background-blur = true;
     };
   };
+  programs.starship = {
+    enable = true;
+    enableZshIntegration = true;
+    settings = { };
+  };
 }

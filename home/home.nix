@@ -12,7 +12,7 @@
     ./modules/hm-gaming.nix
     #./modules/hm-streaming.nix
     ./modules/helix.nix
-    ./modules/ghostty.nix
+    ./modules/hm-terminal.nix
   ];
 
   # Home Manager Identity
@@ -39,12 +39,6 @@
       rebuild = "sudo snapper -c root create --description 'pre-rebuild' && sudo nixos-rebuild switch --flake .#$(hostname)";
       nixcd = "cd /home/omniwench/nixos-dotfiles";
     };
-  };
-  # Starship configuration
-  programs.starship = {
-    enable = true;
-    enableZshIntegration = true;
-    settings = { };
   };
 
   # XDG user directories
