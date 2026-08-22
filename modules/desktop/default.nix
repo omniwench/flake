@@ -7,6 +7,7 @@
   };
 
   # Keyring
+  security.polkit.enable = true;
   security.pam.services.sddm.enableGnomeKeyring = true;
 
   # Low-level System Packages

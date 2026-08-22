@@ -220,5 +220,6 @@
     }
 
     spawn-at-startup "sh" "-c" "QT_QUICK_CONTROLS_STYLE=Fusion qs -c noctalia-shell"
+    spawn-at-startup "polkit-kde-agent-1"
   '';
 }

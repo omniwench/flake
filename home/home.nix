@@ -11,7 +11,9 @@
     ./modules/hm-noctalia.nix
 
     ./modules/hm-cursor.nix
+    ./modules/hm-files.nix
     ./modules/hm-launcher.nix
+    ./modules/hm-polkit.nix
     ./modules/hm-clipboard.nix
     ./modules/hm-helix.nix
     ./modules/hm-terminal.nix
@@ -19,7 +21,7 @@
     ./modules/hm-browser.nix
     ./modules/hm-apps.nix
     ./modules/hm-gaming.nix
-    #./modules/hm-streaming.nix
+    ./modules/hm-streaming.nix
 
     # Imports from flake
     inputs.niri.homeModules.niri
