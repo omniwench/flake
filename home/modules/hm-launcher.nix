@@ -3,6 +3,11 @@
   programs.fuzzel = {
     enable = true;
     settings = {
+      main = {
+        width = 50;
+        lines = 12;
+        font = "monospace:size=14";
+      };
       colors = {
         background = "1a1a1aee";
         text = "e0e0e0ff";

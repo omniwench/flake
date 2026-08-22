@@ -13,12 +13,12 @@
     ../../modules/desktop
     ../../modules/hardware
     ../../modules/hardware/goxlr.nix
-    ../../modules/hardware/storage/desktop.nix
+    ../../modules/hardware/storage/ow-desktop.nix
     ../../modules/services/backup.nix
+    ../../modules/services/vpn.nix
     ../../modules/gaming
 
     # Not yet written - uncomment as each is created
-    #		../../modules/services/vpn.nix
     #		../../modules/services/sync.nix
   ];
 
