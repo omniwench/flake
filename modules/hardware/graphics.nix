@@ -20,6 +20,10 @@
     powerManagement.enable = true;
   };
 
+  environment.variables = {
+    XL_NVNGXPATH = "${config.hardware.nvidia.package}/lib/nvidia/wine";
+  };
+
   environment.systemPackages = [
     pkgs.btop
   ];

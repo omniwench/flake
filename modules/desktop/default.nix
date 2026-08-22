@@ -1,9 +1,22 @@
-{ config, pkgs, ... }:
 {
+  config,
+  pkgs,
+  inputs,
+  ...
+}:
+{
+  imports = [
+    inputs.silentSDDM.nixosModules.default
+    ./niri.nix
+    ./portals.nix
+    ./audio.nix
+    ./bluetooth.nix
+  ];
+
   # SDDM Environment
-  services.displayManager.sddm = {
+  programs.silentSDDM = {
     enable = true;
-    wayland.enable = true;
+    theme = "default";
   };
 
   # Keyring
@@ -23,11 +36,4 @@
   environment.sessionVariables = {
     NIXOS_OZONE_WL = "1";
   };
-
-  imports = [
-    ./niri.nix
-    ./portals.nix
-    ./audio.nix
-    ./bluetooth.nix
-  ];
 }

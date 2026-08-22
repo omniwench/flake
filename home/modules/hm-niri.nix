@@ -15,8 +15,11 @@
         }
         mouse {
         }
+        
         trackpoint {
         }
+        
+        focus-follows-mouse max-scroll-amount="0%"
     }
 
     output "HDMI-A-1" {
@@ -69,6 +72,11 @@
         background-effect {
             blur true
         }
+    }
+
+    window-rule {
+    match app-id="ffxiv_dx11.exe"
+    open-floating true
     }
 
     binds {

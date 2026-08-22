@@ -23,6 +23,8 @@
     ./modules/hm-gaming.nix
     ./modules/hm-streaming.nix
 
+    ./modules/hm-ffxiv-dlss.nix
+
     # Imports from flake
     inputs.niri.homeModules.niri
     inputs.noctalia.homeModules.default
