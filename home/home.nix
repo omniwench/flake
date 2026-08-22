@@ -10,6 +10,7 @@
     ./modules/hm-niri.nix
     ./modules/hm-noctalia.nix
 
+    ./modules/hm-cursor.nix
     ./modules/hm-launcher.nix
     ./modules/hm-clipboard.nix
     ./modules/hm-helix.nix
