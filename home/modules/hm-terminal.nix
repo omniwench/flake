@@ -3,10 +3,10 @@
   programs.ghostty = {
     enable = true;
     settings = {
-      theme = "Catppuccin Mocha";
+      theme = "Desert";
       font-family = "FiraCode Nerd Font";
       font-size = 12;
-      background-opacity = 0.65;
+      background-opacity = 0.80;
       background-blur = true;
     };
   };

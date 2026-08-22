@@ -34,6 +34,8 @@
       nixpkgs,
       nixpkgs-unstable,
       home-manager,
+      niri,
+      noctalia,
       plasma-manager,
       sops-nix,
       ...

@@ -6,9 +6,13 @@
 }:
 {
   home.packages = with pkgs; [
+
+    # App Packages
     spotify
     obsidian
     qbittorrent
+
+    # Shell Packages
     tmux
     nil
     restic

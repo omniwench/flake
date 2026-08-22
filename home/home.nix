@@ -16,6 +16,7 @@
     #./modules/hm-streaming.nix
     ./modules/hm-helix.nix
     ./modules/hm-terminal.nix
+    ./modules/hm-fuzzel.nix
 
     # Imports from flake
     inputs.niri.homeModules.niri

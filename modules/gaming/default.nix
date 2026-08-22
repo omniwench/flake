@@ -22,5 +22,6 @@
     wineWow64Packages.stable
     winetricks
     vulkan-tools
+    heroic
   ];
 }
