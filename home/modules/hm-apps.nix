@@ -17,6 +17,7 @@
     nil
     restic
     file
+    tree
   ];
 
   xdg.desktopEntries.obsidian = {

@@ -7,16 +7,18 @@
 }:
 {
   imports = [
-    ./modules/hm-desktop.nix
     ./modules/hm-niri.nix
     ./modules/hm-noctalia.nix
+
+    ./modules/hm-launcher.nix
+    ./modules/hm-clipboard.nix
+    ./modules/hm-helix.nix
+    ./modules/hm-terminal.nix
+
     ./modules/hm-browser.nix
     ./modules/hm-apps.nix
     ./modules/hm-gaming.nix
     #./modules/hm-streaming.nix
-    ./modules/hm-helix.nix
-    ./modules/hm-terminal.nix
-    ./modules/hm-fuzzel.nix
 
     # Imports from flake
     inputs.niri.homeModules.niri
