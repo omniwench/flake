@@ -63,6 +63,14 @@
         open-floating true
     }
 
+    window-rule {
+        match app-id="com.mitchellh.ghostty"
+        draw-border-with-background false
+        background-effect {
+            blur true
+        }
+    }
+
     binds {
         Mod+Shift+Slash { show-hotkey-overlay; }
         Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
