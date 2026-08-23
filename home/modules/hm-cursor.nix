@@ -1,8 +1,8 @@
 { pkgs, ... }:
 {
   home.pointerCursor = {
-    package = pkgs.nordzy-cursor-theme;
-    name = "Nordzy-cursors";
+    package = pkgs.kdePackages.breeze;
+    name = "breeze_cursors";
     size = 24;
     gtk.enable = true;
     x11.enable = true;
