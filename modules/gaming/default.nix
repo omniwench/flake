@@ -23,5 +23,6 @@
     winetricks
     vulkan-tools
     heroic
+    lutris
   ];
 }

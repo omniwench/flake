@@ -1,11 +1,14 @@
 { pkgs, ... }:
 {
+  home.file.".config/keymap.xkb".source = ../files/keymap.xkb;
+
   programs.niri.package = pkgs.niri;
 
   programs.niri.config = ''
     input {
         keyboard {
             xkb {
+             file "~/.config/keymap.xkb"
             }
             numlock
         }
