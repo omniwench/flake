@@ -25,7 +25,6 @@
 
     # Imports from flake
     inputs.niri.homeModules.niri
-    inputs.noctalia.homeModules.default
   ];
 
   # Home Manager Identity

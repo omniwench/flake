@@ -54,8 +54,6 @@
         xcursor-size 24
     }
 
-    spawn-at-startup "waybar"
-
     hotkey-overlay {
     }
 
@@ -91,7 +89,7 @@
         Mod+Shift+Slash { show-hotkey-overlay; }
         Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
         Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
-        Super+Alt+L hotkey-overlay-title="Lock the Screen: noctalia" { spawn-sh "qs -c noctalia-shell ipc call lockScreen lock"; }
+        Super+Alt+L hotkey-overlay-title="Lock the Screen: noctalia" { spawn "noctalia" "msg" "session" "lock"; }
         Super+Alt+S allow-when-locked=true hotkey-overlay-title=null { spawn-sh "pkill orca || exec orca"; }
 
         XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1+ -l 1.0"; }
@@ -235,6 +233,6 @@
         Mod+Shift+P { power-off-monitors; }
     }
 
-    spawn-at-startup "sh" "-c" "QT_QUICK_CONTROLS_STYLE=Fusion QSG_ANTIALIASING_METHOD=msaa qs -c noctalia-shell"
+    spawn-at-startup "noctalia"
   '';
 }
