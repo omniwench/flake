@@ -2,7 +2,7 @@
 {
   imports = [ inputs.noctalia.homeModules.default ];
 
-  xdg.configFile."noctalia/palettes/MonoGold.json".source = ../files/noctalia/MonoGold.json;
+  xdg.configFile."noctalia/palettes/Asiimov.json".source = ../files/noctalia/Asiimov.json;
 
   programs.noctalia = {
     enable = true;
@@ -10,7 +10,7 @@
       theme = {
         mode = "dark";
         source = "custom";
-        custom_palette = "MonoGold";
+        custom_palette = "Asiimov";
       };
     };
   };
