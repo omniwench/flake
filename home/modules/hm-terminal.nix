@@ -1,12 +1,10 @@
 { config, pkgs, ... }:
 let
-  # Built from raw codepoints via fromJSON so the Nix source stays plain
-  # ASCII — pasting the literal glyphs directly keeps getting mangled
-  # in transit and silently dropping the chevrons.
   shade1 = builtins.fromJSON ''"\u2591"''; # ░
   shade2 = builtins.fromJSON ''"\u2592"''; # ▒
   shade3 = builtins.fromJSON ''"\u2593"''; # ▓
   chevron = builtins.fromJSON ''"\ue0b0"''; # (powerline right triangle)
+  nixos = builtins.fromJSON ''"\uf313"''; # (Nerd Font NixOS logo)
 in
 {
   programs.ghostty = {
@@ -56,7 +54,7 @@ in
       "$schema" = "https://starship.rs/config-schema.json";
 
       format = ''
-        [${shade1}${shade2}${shade3}](#0d0d0d)$os[${chevron}](bg:#f2f2f2 fg:#0d0d0d)$directory[${chevron}](fg:#f2f2f2 bg:#ff7a00)$git_branch$git_status[${chevron}](fg:#ff7a00 bg:#0d0d0d)$nodejs$bun$rust$golang$php[${chevron}](fg:#0d0d0d bg:#f2f2f2)$time[ ${chevron}](fg:#f2f2f2)
+        [${shade1}${shade2}${shade3}](#0d0d0d)$os[${chevron}](bg:#f2f2f2 fg:#0d0d0d)$directory[${chevron}](fg:#f2f2f2 bg:#ff7a00)$git_branch$git_status[${chevron}](fg:#ff7a00 bg:#0d0d0d)$nodejs$bun$rust$golang$php[${chevron}](fg:#0d0d0d bg:#f2f2f2)$time[${chevron}](fg:#f2f2f2)
         $character'';
 
       directory = {
@@ -128,6 +126,7 @@ in
       };
 
       os.symbols = {
+        NixOS = nixos;
         Windows = "󰍲";
         Ubuntu = "󰕈";
         SUSE = "";
