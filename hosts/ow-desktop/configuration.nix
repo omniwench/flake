@@ -12,9 +12,9 @@
     ../../modules/security
     ../../modules/desktop
     ../../modules/hardware
-    ../../modules/hardware/goxlr.nix
     ../../modules/hardware/storage/ow-desktop.nix
     ../../modules/services/backup.nix
+    ../../modules/services/goxlr.nix
     ../../modules/services/vpn.nix
     ../../modules/gaming
 
