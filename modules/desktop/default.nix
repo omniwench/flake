@@ -8,16 +8,11 @@
   imports = [
     inputs.silentSDDM.nixosModules.default
     ./niri.nix
+    ./greeter.nix
     ./portals.nix
     ./audio.nix
     ./bluetooth.nix
   ];
-
-  # SDDM Environment
-  programs.silentSDDM = {
-    enable = true;
-    theme = "default";
-  };
 
   # Keyring
   security.polkit.enable = true;

@@ -24,7 +24,8 @@
       };
       widget.launcher = {
         custom_image = "${config.home.homeDirectory}/.local/share/noctalia-assets/nixos-logo.svg";
-        custom_image_colorize = true;
+        custom_image_colorize = false;
+        color = "primary";
       };
     };
   };

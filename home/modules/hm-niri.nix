@@ -50,7 +50,7 @@
     }
 
     cursor {
-        xcursor-theme "breeze_cursors"
+        xcursor-theme "phinger-cursors-dark"
         xcursor-size 24
     }
 
