@@ -1,8 +1,15 @@
-{ pkgs, inputs, ... }:
+{
+  pkgs,
+  inputs,
+  config,
+  ...
+}:
 {
   imports = [ inputs.noctalia.homeModules.default ];
 
   xdg.configFile."noctalia/palettes/Asiimov.json".source = ../files/noctalia/Asiimov.json;
+
+  xdg.dataFile."noctalia-assets/nixos-logo.svg".source = ../files/icons/nixos-logo.svg;
 
   programs.noctalia = {
     enable = true;
@@ -11,6 +18,13 @@
         mode = "dark";
         source = "custom";
         custom_palette = "Asiimov";
+      };
+      osd.kinds = {
+        lock_keys = false;
+      };
+      widget.launcher = {
+        custom_image = "${config.home.homeDirectory}/.local/share/noctalia-assets/nixos-logo.svg";
+        custom_image_colorize = true;
       };
     };
   };

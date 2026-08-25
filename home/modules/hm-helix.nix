@@ -13,7 +13,7 @@
         fg-dim = "#999999";
         white = "#ffffff";
         gray = "#4d4d4d";
-        orange = "#ff7a00";
+        orange = "#fabf7d";
         orange-dim = "#cc6200";
         red = "#ff4d4d";
         green = "#6bcf6b";

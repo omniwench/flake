@@ -17,16 +17,16 @@ in
 
       background = "#0d0d0d";
       foreground = "#f2f2f2";
-      cursor-color = "#ff7a00";
+      cursor-color = "#fabf7d";
       cursor-text = "#0d0d0d";
-      selection-background = "#ff7a00";
+      selection-background = "#fabf7d";
       selection-foreground = "#0d0d0d";
 
       palette = [
         "0=#0d0d0d"
         "1=#ff4d4d"
         "2=#6bcf6b"
-        "3=#ff7a00"
+        "3=#fabf7d"
         "4=#999999"
         "5=#bfbfbf"
         "6=#cccccc"
@@ -54,7 +54,7 @@ in
       "$schema" = "https://starship.rs/config-schema.json";
 
       format = ''
-        [${shade1}${shade2}${shade3}](#0d0d0d)$os[${chevron}](bg:#f2f2f2 fg:#0d0d0d)$directory[${chevron}](fg:#f2f2f2 bg:#ff7a00)$git_branch$git_status[${chevron}](fg:#ff7a00 bg:#0d0d0d)$nodejs$bun$rust$golang$php[${chevron}](fg:#0d0d0d bg:#f2f2f2)$time[${chevron}](fg:#f2f2f2)
+        [${shade1}${shade2}${shade3}](#0d0d0d)$os[${chevron}](bg:#f2f2f2 fg:#0d0d0d)$directory[${chevron}](fg:#f2f2f2 bg:#fabf7d)$git_branch$git_status[${chevron}](fg:#fabf7d bg:#0d0d0d)$nodejs$bun$rust$golang$php[${chevron}](fg:#0d0d0d bg:#f2f2f2)$time[${chevron}](fg:#f2f2f2)
         $character'';
 
       directory = {
@@ -73,13 +73,13 @@ in
 
       git_branch = {
         symbol = "";
-        style = "bg:#ff7a00";
-        format = "[[ $symbol $branch ](fg:#0d0d0d bg:#ff7a00)]($style)";
+        style = "bg:#fabf7d";
+        format = "[[ $symbol $branch ](fg:#0d0d0d bg:#fabf7d)]($style)";
       };
 
       git_status = {
-        style = "bg:#ff7a00";
-        format = "[[($all_status$ahead_behind )](fg:#0d0d0d bg:#ff7a00)]($style)";
+        style = "bg:#fabf7d";
+        format = "[[($all_status$ahead_behind )](fg:#0d0d0d bg:#fabf7d)]($style)";
       };
 
       nodejs = {
@@ -152,7 +152,7 @@ in
       };
 
       character = {
-        success_symbol = "[❯](bold #ff7a00)";
+        success_symbol = "[❯](bold #fabf7d)";
         error_symbol = "[❯](bold #ff4d4d)";
       };
     };

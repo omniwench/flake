@@ -1,7 +1,6 @@
-
 {
   "dark": {
-    "mPrimary": "#ff7a00",
+    "mPrimary": "#fabf7d",
     "mOnPrimary": "#0d0d0d",
     "mSecondary": "#f2f2f2",
     "mOnSecondary": "#0d0d0d",
@@ -12,7 +11,7 @@
     "mSurface": "#0d0d0d",
     "mOnSurface": "#f2f2f2",
     "mSurfaceVariant": "#1a1a1a",
-    "mOnSurfaceVariant": "#ff7a00",
+    "mOnSurfaceVariant": "#fabf7d",
     "mOutline": "#4d4d4d",
     "mShadow": "#000000",
     "mHover": "#262626",
@@ -20,15 +19,15 @@
     "terminal": {
       "background": "#0d0d0d",
       "foreground": "#f2f2f2",
-      "cursor": "#ff7a00",
+      "cursor": "#fabf7d",
       "cursorText": "#0d0d0d",
-      "selectionBg": "#ff7a00",
+      "selectionBg": "#fabf7d",
       "selectionFg": "#0d0d0d",
       "normal": {
         "black": "#0d0d0d",
         "red": "#ff4d4d",
         "green": "#6bcf6b",
-        "yellow": "#ff7a00",
+        "yellow": "#fabf7d",
         "blue": "#999999",
         "magenta": "#bfbfbf",
         "cyan": "#cccccc",
