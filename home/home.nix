@@ -22,6 +22,7 @@
     ./modules/hm-apps.nix
     ./modules/hm-gaming.nix
     ./modules/hm-streaming.nix
+    ./modules/hm-ffxiv.nix
 
     # Imports from flake
     inputs.niri.homeModules.niri
