@@ -6,7 +6,6 @@
 }:
 {
   imports = [
-    inputs.silentSDDM.nixosModules.default
     ./niri.nix
     ./greeter.nix
     ./portals.nix
