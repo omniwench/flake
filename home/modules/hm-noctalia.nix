@@ -21,6 +21,8 @@
       };
       osd.kinds = {
         lock_keys = false;
+        privacy = false;
+        media = false;
       };
       widget.launcher = {
         custom_image = "${config.home.homeDirectory}/.local/share/noctalia-assets/nixos-logo.svg";

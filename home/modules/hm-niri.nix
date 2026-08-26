@@ -89,7 +89,7 @@
     binds {
         Mod+Shift+Slash { show-hotkey-overlay; }
         Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
-        Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
+        Mod+D hotkey-overlay-title="Noctalia Launcher (testing)" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
         Super+Alt+L hotkey-overlay-title="Lock the Screen: noctalia" { spawn "noctalia" "msg" "session" "lock"; }
         Super+Alt+S allow-when-locked=true hotkey-overlay-title=null { spawn-sh "pkill orca || exec orca"; }
 

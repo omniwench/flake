@@ -12,7 +12,6 @@
 
     ./modules/hm-cursor.nix
     ./modules/hm-files.nix
-    ./modules/hm-launcher.nix
     ./modules/hm-polkit.nix
     ./modules/hm-clipboard.nix
     ./modules/hm-helix.nix
