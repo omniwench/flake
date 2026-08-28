@@ -233,7 +233,5 @@
         Ctrl+Alt+Delete { quit; }
         Mod+Shift+P { power-off-monitors; }
     }
-
-    spawn-at-startup "noctalia"
   '';
 }

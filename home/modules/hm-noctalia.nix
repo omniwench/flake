@@ -13,6 +13,7 @@
 
   programs.noctalia = {
     enable = true;
+    systemd.enable = true;
     settings = {
       theme = {
         mode = "dark";
@@ -29,6 +30,7 @@
         custom_image_colorize = false;
         color = "primary";
       };
+      shell.launch_apps_as_systemd_services = true;
     };
   };
 }
