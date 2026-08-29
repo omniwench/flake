@@ -15,6 +15,7 @@ in
       inputs.sops-nix.nixosModules.sops
       inputs.home-manager.nixosModules.home-manager
       config.flake.modules.nixos.hardening
+      config.flake.modules.nixos.gaming
       {
         home-manager.useGlobalPkgs = true;
         home-manager.useUserPackages = true;

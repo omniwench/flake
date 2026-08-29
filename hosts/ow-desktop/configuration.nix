@@ -15,7 +15,6 @@
     ../../modules/services/backup.nix
     ../../modules/services/goxlr.nix
     ../../modules/services/vpn.nix
-    ../../modules/gaming
 
     # Not yet written - uncomment as each is created
     #		../../modules/services/sync.nix
