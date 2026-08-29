@@ -32,7 +32,13 @@
   outputs =
     inputs:
     inputs.flake-parts.lib.mkFlake { inherit inputs; } {
+      options.flake.modules = inputs.nixpkgs.lib.mkOption {
+        type = inputs.nixpkgs.lib.types.lazyAttrsOf (
+          inputs.nixpkgs.lib.types.lazyAttrsOf inputs.nixpkgs.lib.types.deferredModule
+        );
+        default = { };
+      };
+
       imports = [ (inputs.import-tree ./modules-dendritic) ];
     };
-
 }

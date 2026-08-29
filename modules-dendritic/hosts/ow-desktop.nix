@@ -22,6 +22,7 @@ in
           imports = [
             ../../home/home.nix
             config.flake.modules.homeManager.noctalia
+            config.flake.modules.homeManager.cursor
           ];
         };
       }
