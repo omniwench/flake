@@ -21,6 +21,16 @@ in
       config.flake.modules.nixos.backup
       config.flake.modules.nixos.graphics
       config.flake.modules.nixos.storage-desktop
+      config.flake.modules.nixos.fonts
+      config.flake.modules.nixos.locale
+      config.flake.modules.nixos.shell
+      config.flake.modules.nixos.boot
+      config.flake.modules.nixos.power
+      config.flake.modules.nixos.network
+      config.flake.modules.nixos.users
+      config.flake.modules.nixos.nix-config
+      config.flake.modules.nixos.logging
+      config.flake.modules.nixos.maintenance
       {
         home-manager.useGlobalPkgs = true;
         home-manager.useUserPackages = true;

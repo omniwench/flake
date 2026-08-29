@@ -8,7 +8,6 @@
   imports = [
     ./hardware-configuration.nix
 
-    ../../modules/core
     ../../modules/desktop
 
     # Not yet written - uncomment as each is created
