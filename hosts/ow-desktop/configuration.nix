@@ -9,7 +9,6 @@
     ./hardware-configuration.nix
 
     ../../modules/core
-    ../../modules/security
     ../../modules/desktop
     ../../modules/hardware
     ../../modules/hardware/storage/ow-desktop.nix
