@@ -9,7 +9,6 @@
   imports = [
     ./modules/hm-niri.nix
 
-    ./modules/hm-polkit.nix
     ./modules/hm-helix.nix
     ./modules/hm-terminal.nix
 
