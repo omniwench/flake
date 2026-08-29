@@ -8,8 +8,6 @@
   imports = [
     ./hardware-configuration.nix
 
-    ../../modules/desktop
-
     # Not yet written - uncomment as each is created
     #		../../modules/services/sync.nix
   ];

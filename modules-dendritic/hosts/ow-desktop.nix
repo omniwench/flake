@@ -31,6 +31,13 @@ in
       config.flake.modules.nixos.nix-config
       config.flake.modules.nixos.logging
       config.flake.modules.nixos.maintenance
+      config.flake.modules.nixos.packages
+      config.flake.modules.nixos.desktop-session
+      config.flake.modules.nixos.niri
+      config.flake.modules.nixos.greeter
+      config.flake.modules.nixos.portals
+      config.flake.modules.nixos.audio
+      config.flake.modules.nixos.bluetooth
       {
         home-manager.useGlobalPkgs = true;
         home-manager.useUserPackages = true;
