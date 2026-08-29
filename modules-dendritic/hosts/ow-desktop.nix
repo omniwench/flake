@@ -20,7 +20,7 @@ in
         home-manager.extraSpecialArgs = { inherit inputs pkgs-unstable; };
         home-manager.users.omniwench = {
           imports = [
-            ../../home/home.nix
+            config.flake.modules.homeManager.identity
             config.flake.modules.homeManager.niri
             config.flake.modules.homeManager.noctalia
             config.flake.modules.homeManager.cursor
