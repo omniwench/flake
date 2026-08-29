@@ -24,6 +24,7 @@ in
             config.flake.modules.homeManager.noctalia
             config.flake.modules.homeManager.cursor
             config.flake.modules.homeManager.clipboard
+            config.flake.modules.homeManager.filemanager
           ];
         };
       }
