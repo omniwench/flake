@@ -11,7 +11,6 @@
 
     ./modules/hm-files.nix
     ./modules/hm-polkit.nix
-    ./modules/hm-clipboard.nix
     ./modules/hm-helix.nix
     ./modules/hm-terminal.nix
 
