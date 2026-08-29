@@ -19,6 +19,7 @@ in
       config.flake.modules.nixos.vpn
       config.flake.modules.nixos.goxlr
       config.flake.modules.nixos.backup
+      config.flake.modules.nixos.graphics
       {
         home-manager.useGlobalPkgs = true;
         home-manager.useUserPackages = true;
