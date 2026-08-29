@@ -12,7 +12,6 @@
     ./modules/hm-helix.nix
     ./modules/hm-terminal.nix
 
-    ./modules/hm-browser.nix
     ./modules/hm-streaming.nix
 
     # Imports from flake
