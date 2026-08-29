@@ -9,8 +9,6 @@
   imports = [
     ./modules/hm-niri.nix
 
-    ./modules/hm-terminal.nix
-
     # Imports from flake
     inputs.niri.homeModules.niri
   ];

@@ -31,6 +31,7 @@ in
             config.flake.modules.homeManager.gaming
             config.flake.modules.homeManager.streaming
             config.flake.modules.homeManager.helix
+            config.flake.modules.homeManager.terminal
           ];
         };
       }
