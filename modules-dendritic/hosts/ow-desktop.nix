@@ -21,6 +21,7 @@ in
         home-manager.users.omniwench = {
           imports = [
             ../../home/home.nix
+            config.flake.modules.homeManager.niri
             config.flake.modules.homeManager.noctalia
             config.flake.modules.homeManager.cursor
             config.flake.modules.homeManager.clipboard

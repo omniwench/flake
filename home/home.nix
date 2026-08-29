@@ -7,10 +7,6 @@
 }:
 {
   imports = [
-    ./modules/hm-niri.nix
-
-    # Imports from flake
-    inputs.niri.homeModules.niri
   ];
 
   # Home Manager Identity
