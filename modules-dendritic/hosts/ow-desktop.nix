@@ -26,6 +26,7 @@ in
             config.flake.modules.homeManager.clipboard
             config.flake.modules.homeManager.filemanager
             config.flake.modules.homeManager.polkit
+            config.flake.modules.homeManager.apps
             config.flake.modules.homeManager.gaming
           ];
         };

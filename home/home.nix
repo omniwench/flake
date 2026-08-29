@@ -13,7 +13,6 @@
     ./modules/hm-terminal.nix
 
     ./modules/hm-browser.nix
-    ./modules/hm-apps.nix
     ./modules/hm-streaming.nix
 
     # Imports from flake
