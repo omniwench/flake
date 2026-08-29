@@ -20,6 +20,7 @@ in
       config.flake.modules.nixos.goxlr
       config.flake.modules.nixos.backup
       config.flake.modules.nixos.graphics
+      config.flake.modules.nixos.storage-desktop
       {
         home-manager.useGlobalPkgs = true;
         home-manager.useUserPackages = true;

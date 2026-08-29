@@ -10,7 +10,6 @@
 
     ../../modules/core
     ../../modules/desktop
-    ../../modules/hardware/storage/ow-desktop.nix
 
     # Not yet written - uncomment as each is created
     #		../../modules/services/sync.nix
