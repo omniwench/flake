@@ -8,7 +8,6 @@
 {
   imports = [
     ./modules/hm-niri.nix
-    ./modules/hm-noctalia.nix
 
     ./modules/hm-cursor.nix
     ./modules/hm-files.nix

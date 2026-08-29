@@ -10,6 +10,11 @@
         size = 24;
         path = "${pkgs.phinger-cursors}/share/icons";
       };
+
+      appearance = {
+        hide_logo = true;
+      };
+
       keyboard.layout = "us";
     };
   };

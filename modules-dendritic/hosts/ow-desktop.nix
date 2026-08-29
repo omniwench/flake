@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, config, ... }:
 let
   system = "x86_64-linux";
   pkgs-unstable = import inputs.nixpkgs-unstable {
@@ -18,7 +18,12 @@ in
         home-manager.useGlobalPkgs = true;
         home-manager.useUserPackages = true;
         home-manager.extraSpecialArgs = { inherit inputs pkgs-unstable; };
-        home-manager.users.omniwench = import ../../home/home.nix;
+        home-manager.users.omniwench = {
+          imports = [
+            ../../home/home.nix
+            config.flake.modules.homeManager.noctalia
+          ];
+        };
       }
     ];
   };
