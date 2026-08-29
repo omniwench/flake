@@ -4,7 +4,6 @@
   boot.loader.efi.canTouchEfiVariables = true;
   boot.loader.timeout = 5;
   boot.plymouth.enable = true;
-
   boot.kernelParams = [
     "quiet"
     "splash"
@@ -12,7 +11,7 @@
     "rd.udev.log_level=3"
     "rd.systemd.show_status=false"
   ];
-
   boot.consoleLogLevel = 0;
   boot.initrd.verbose = false;
+  boot.initrd.systemd.enable = true;
 }

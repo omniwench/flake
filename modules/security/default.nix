@@ -1,7 +1,6 @@
 { config, pkgs, ... }:
 {
-	imports = [
-		./hardening.nix
-		./tpm2.nix
-	];
+  imports = [
+    ./hardening.nix
+  ];
 }
