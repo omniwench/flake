@@ -39,6 +39,6 @@
         default = { };
       };
 
-      imports = [ (inputs.import-tree ./modules-dendritic) ];
+      imports = [ (inputs.import-tree ./modules) ];
     };
 }
