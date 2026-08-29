@@ -32,5 +32,12 @@
           autoUpdateNotification = true;
         };
       };
+
+      xdg.mimeApps = {
+        enable = true;
+        defaultApplications = {
+          "x-scheme-handler/discord" = "vesktop.desktop";
+        };
+      };
     };
 }
