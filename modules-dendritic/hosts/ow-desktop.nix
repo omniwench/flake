@@ -16,6 +16,9 @@ in
       inputs.home-manager.nixosModules.home-manager
       config.flake.modules.nixos.hardening
       config.flake.modules.nixos.gaming
+      config.flake.modules.nixos.vpn
+      config.flake.modules.nixos.goxlr
+      config.flake.modules.nixos.backup
       {
         home-manager.useGlobalPkgs = true;
         home-manager.useUserPackages = true;
