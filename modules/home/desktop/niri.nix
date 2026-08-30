@@ -25,6 +25,7 @@
             trackpoint {
             }
             focus-follows-mouse max-scroll-amount="0%"
+            disable-power-key-handling
         }
         output "HDMI-A-1" {
             mode "1920x1080@239.964"
