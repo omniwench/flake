@@ -1,15 +1,11 @@
 { inputs, config, ... }:
 let
   system = "x86_64-linux";
-  pkgs-unstable = import inputs.nixpkgs-unstable {
-    inherit system;
-    config.allowUnfree = true;
-  };
 in
 {
   flake.nixosConfigurations.ow-desktop = inputs.nixpkgs.lib.nixosSystem {
     inherit system;
-    specialArgs = { inherit inputs pkgs-unstable; };
+    specialArgs = { inherit inputs; };
     modules = [
       inputs.sops-nix.nixosModules.sops
       inputs.home-manager.nixosModules.home-manager
@@ -58,7 +54,7 @@ in
       {
         home-manager.useGlobalPkgs = true;
         home-manager.useUserPackages = true;
-        home-manager.extraSpecialArgs = { inherit inputs pkgs-unstable; };
+        home-manager.extraSpecialArgs = { inherit inputs; };
         home-manager.users.omniwench = {
           imports = with config.flake.modules.homeManager; [
             identity
@@ -74,6 +70,7 @@ in
             helix
             gaming
             streaming
+            goxlr
           ];
         };
       }
