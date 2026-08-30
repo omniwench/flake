@@ -39,6 +39,9 @@
         default = { };
       };
 
-      imports = [ (inputs.import-tree ./modules) ];
+      imports = [
+        (inputs.import-tree ./modules)
+        (inputs.import-tree ./hosts)
+      ];
     };
 }

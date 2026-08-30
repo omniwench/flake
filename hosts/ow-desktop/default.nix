@@ -11,11 +11,13 @@ in
     inherit system;
     specialArgs = { inherit inputs pkgs-unstable; };
     modules = [
-      ../../hosts/ow-desktop/configuration.nix
       inputs.sops-nix.nixosModules.sops
       inputs.home-manager.nixosModules.home-manager
     ]
     ++ (with config.flake.modules.nixos; [
+      ow-desktop-configuration
+      ow-desktop-hardware
+
       # Boot & core system
       boot
       nix-config
@@ -59,26 +61,17 @@ in
         home-manager.extraSpecialArgs = { inherit inputs pkgs-unstable; };
         home-manager.users.omniwench = {
           imports = with config.flake.modules.homeManager; [
-            # Identity & core
             identity
-
-            # Desktop shell
             niri
             noctalia
             cursor
-
-            # Desktop utilities
             clipboard
             filemanager
             polkit
-
-            # Applications
             apps
             browser
             terminal
             helix
-
-            # Gaming / streaming
             gaming
             streaming
           ];
