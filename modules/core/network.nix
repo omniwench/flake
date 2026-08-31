@@ -5,12 +5,6 @@
       networking.networkmanager.enable = true;
       networking.firewall = {
         enable = true;
-        allowedTCPPorts = [ 22000 ];
-        allowedUDPPorts = [
-          22000
-          21027
-          49983
-        ];
       };
 
       # Intel AX201 wifi needs the non-free iwlwifi firmware blob to create

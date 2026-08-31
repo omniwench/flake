@@ -1,0 +1,8 @@
+keys:
+  - &omniwench_desktop age18tqv44vhwatlma7q66ven29hvshgtw2xvyax8uvzr07wh7geruys7kxc92
+
+creation_rules:
+  - path_regex: secrets/.*\.yaml$
+    key_groups:
+      - age:
+          - *omniwench_desktop
