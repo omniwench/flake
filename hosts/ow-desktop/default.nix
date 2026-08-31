@@ -18,6 +18,7 @@ in
       boot
       nix-config
       users
+      secrets
       network
 
       # Hardware

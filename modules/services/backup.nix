@@ -1,10 +1,10 @@
 {
   flake.modules.nixos.backup =
-    { ... }:
+    { config, ... }:
     {
       services.restic.backups.local = {
         repository = "/mnt/backup/restic-repo";
-        passwordFile = "/home/omniwench/.secrets/restic-key";
+        passwordFile = config.sops.secrets.restic_backup_key.path;
         paths = [
           "/home/omniwench/Documents"
           "/home/omniwench/Pictures"

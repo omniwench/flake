@@ -1,7 +1,9 @@
 {
   flake.modules.nixos.users =
-    { ... }:
+    { config, ... }:
     {
+      users.mutableUsers = false;
+
       users.users.omniwench = {
         isNormalUser = true;
         description = "Omniwench";
@@ -12,7 +14,7 @@
           "audio"
           "input"
         ];
-        hashedPassword = "REDACTED";
+        hashedPasswordFile = config.sops.secrets.omniwench_password_hash.path;
         homeMode = "711";
       };
     };
