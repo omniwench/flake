@@ -52,6 +52,7 @@ in
       goxlr
       backup
       gaming
+      dualsense
     ])
     ++ [
       {
