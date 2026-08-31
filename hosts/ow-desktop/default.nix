@@ -30,6 +30,8 @@ in
       logging
       maintenance
       hardening
+      kernel-hardening
+      apparmor
 
       # Environment
       locale
