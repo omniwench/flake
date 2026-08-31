@@ -6,5 +6,6 @@
         enable = true;
         packages = [ pkgs.apparmor-profiles ];
       };
+      boot.kernelParams = [ "lsm=landlock,yama,bpf,apparmor" ];
     };
 }
