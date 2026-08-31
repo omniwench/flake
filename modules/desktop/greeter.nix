@@ -6,6 +6,9 @@
       programs.noctalia-greeter = {
         enable = true;
         settings = {
+          output = {
+            name = "DP-1";
+          };
           cursor = {
             theme = "phinger-cursors-dark";
             size = 24;

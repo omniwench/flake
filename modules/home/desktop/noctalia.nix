@@ -27,6 +27,9 @@
             privacy = false;
             media = false;
           };
+          lockscreen = {
+            monitors = [ "DP-1" ];
+          };
 
           widget.launcher = {
             custom_image = "${config.home.homeDirectory}/.local/share/noctalia-assets/nixos-logo.svg";

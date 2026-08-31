@@ -6,5 +6,6 @@
         pciutils
         usbutils
       ];
+      programs.xfconf.enable = true;
     };
 }

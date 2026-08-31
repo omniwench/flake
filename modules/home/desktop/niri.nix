@@ -37,9 +37,11 @@
         }
         prefer-no-csd
         layout {
-            gaps 0
+            gaps 5
             focus-ring {
-                off
+                width 1.5
+                active-color "#fabf7d"
+                inactive-color "#4d4d4d"
             }
             border {
                 off
