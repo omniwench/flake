@@ -39,8 +39,5 @@
         pictures = "${config.home.homeDirectory}/Pictures";
         videos = "${config.home.homeDirectory}/Videos";
       };
-
-      # Secrets
-      # sops.age.keyFile = "${config.home.homeDirectory}/.config/sops/age/keys.txt";
     };
 }

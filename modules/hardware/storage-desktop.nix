@@ -51,6 +51,12 @@
         ];
       };
 
+      fileSystems."/home/.snapshots" = {
+        device = "/dev/disk/by-uuid/df319c7b-587a-4513-ba51-504cdc317d0f";
+        fsType = "btrfs";
+        options = [ "subvol=@home_snapshots" ];
+      };
+
       systemd.tmpfiles.rules = [
         "d /home/omniwench/Games 0755 omniwench users -"
       ];

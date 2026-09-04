@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.ow-desktop-hardware =
+  flake.modules.nixos.ow-desk-main-hardware =
     {
       config,
       lib,

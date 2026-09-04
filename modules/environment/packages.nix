@@ -6,6 +6,8 @@
         pciutils
         usbutils
         libinput
+        sops
+        age
       ];
       programs.xfconf.enable = true;
     };

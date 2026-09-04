@@ -3,7 +3,7 @@ let
   system = "x86_64-linux";
 in
 {
-  flake.nixosConfigurations.ow-desktop = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.ow-desk-main = inputs.nixpkgs.lib.nixosSystem {
     inherit system;
     specialArgs = { inherit inputs; };
     modules = [
@@ -11,8 +11,8 @@ in
       inputs.home-manager.nixosModules.home-manager
     ]
     ++ (with config.flake.modules.nixos; [
-      ow-desktop-configuration
-      ow-desktop-hardware
+      ow-desk-main-configuration
+      ow-desk-main-hardware
 
       # Boot & core system
       boot
@@ -49,6 +49,7 @@ in
 
       # Services / opt-in features
       vpn
+      deluge
       goxlr
       backup
       gaming

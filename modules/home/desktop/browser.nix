@@ -1,18 +1,21 @@
 {
   flake.modules.homeManager.browser =
     { pkgs, ... }:
+    let
+      firefox-vpn = pkgs.writeShellScriptBin "firefox-vpn" ''
+        exec ${pkgs.ivpn}/bin/ivpn splittun -appadd \
+          ${pkgs.firefox}/bin/firefox --no-remote -P vpn "$@"
+      '';
+    in
     {
       programs.firefox = {
         enable = true;
-
         profiles.default = {
           isDefault = true;
-
           search = {
             force = true;
             default = "google";
           };
-
           extraConfig =
             (builtins.readFile (
               pkgs.fetchurl {
@@ -21,13 +24,28 @@
               }
             ))
             + ''
-              // --- Local overrides ---
-              // Keep Firefox's built-in password manager disabled (using Bitwarden instead)
               user_pref("signon.rememberSignons", false);
-              // Don't clear cookies/site data on shutdown — keep logged-in sessions persistent
               user_pref("privacy.sanitize.sanitizeOnShutdown", false);
             '';
         };
+        profiles.vpn = {
+          isDefault = false;
+          id = 1;
+        };
+      };
+
+      home.packages = [ firefox-vpn ];
+
+      xdg.desktopEntries.firefox-vpn = {
+        name = "Firefox (VPN)";
+        genericName = "Web Browser";
+        exec = "firefox-vpn %u";
+        icon = "firefox";
+        type = "Application";
+        categories = [
+          "Network"
+          "WebBrowser"
+        ];
       };
     };
 }

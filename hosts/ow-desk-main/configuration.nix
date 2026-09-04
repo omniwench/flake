@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.ow-desktop-configuration =
+  flake.modules.nixos.ow-desk-main-configuration =
     {
       config,
       pkgs,
@@ -11,7 +11,7 @@
         #           ../../modules/services/sync.nix
       ];
 
-      networking.hostName = "ow-desktop";
+      networking.hostName = "ow-desk-main";
       system.stateVersion = "26.05";
     };
 }
