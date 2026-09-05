@@ -16,7 +16,6 @@ in
 
       # Boot & core system
       boot
-      nix-config
       users
       secrets
       network
@@ -36,6 +35,7 @@ in
       apparmor
 
       # Environment
+      nix
       locale
       shell
       fonts

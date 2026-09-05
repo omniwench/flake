@@ -57,6 +57,9 @@ workspace "browser" {
 workspace "chat" {
     open-on-output "HDMI-A-1"
 }
+workspace "steam" {
+    open-on-output "DP-1"
+}
 window-rule {
     match app-id="firefox"
     open-on-workspace "browser"
@@ -66,6 +69,17 @@ window-rule {
     match app-id="vesktop"
     open-on-workspace "chat"
     open-maximized true
+}
+window-rule {
+    match app-id="steam"
+    open-on-workspace "steam"
+}
+window-rule {
+    match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
+    open-on-workspace "steam"
+    open-floating true
+    open-focused false
+    default-floating-position x=10 y=10 relative-to="bottom-right"
 }
 window-rule {
     match app-id=r#"^org\.wezfurlong\.wezterm$"#
