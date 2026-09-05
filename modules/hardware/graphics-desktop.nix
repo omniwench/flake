@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.graphics =
+  flake.modules.nixos.graphics-desktop =
     { config, pkgs, ... }:
     {
       hardware.graphics = {

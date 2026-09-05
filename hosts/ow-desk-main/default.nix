@@ -22,7 +22,7 @@ in
       network
 
       # Hardware
-      graphics
+      graphics-desktop
       storage-desktop
       snapper
       bluetooth
