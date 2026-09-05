@@ -24,6 +24,7 @@ in
       # Hardware
       graphics
       storage-desktop
+      snapper
       bluetooth
 
       # System behavior

@@ -27,6 +27,7 @@
             privacy = false;
             media = false;
           };
+
           lockscreen = {
             monitors = [ "DP-1" ];
           };

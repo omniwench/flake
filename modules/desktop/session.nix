@@ -2,11 +2,10 @@
   flake.modules.nixos.desktop-session =
     { pkgs, ... }:
     {
-      # Keyring
       security.polkit.enable = true;
       security.pam.services.sddm.enableGnomeKeyring = true;
+      programs.xfconf.enable = true;
 
-      # Low-level System Packages
       environment.systemPackages = with pkgs; [
         dconf
         udisks2

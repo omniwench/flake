@@ -7,9 +7,7 @@
         xivlauncher
       ];
 
-      # FFXIV / DXVK
-      # DXVK by default hides/spoofs the real NVIDIA GPU ID to avoid NVAPI
-      # crashes in some engines. This breaks proper GPU detection and DLSS.
+      # DXVK spoofs the NVIDIA GPU ID by default, breaking GPU detection/DLSS
       home.file.".config/ffxiv/dxvk.conf".text = ''
         dxgi.hideNvidiaGpu = False
         d3d9.hideNvidiaGpu = False

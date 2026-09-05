@@ -2,22 +2,18 @@
   flake.modules.homeManager.identity =
     { config, pkgs, ... }:
     {
-      # Home Manager Identity
       home.username = "omniwench";
       home.homeDirectory = "/home/omniwench";
       home.stateVersion = "26.05";
 
-      # Home Manager
       programs.home-manager.enable = true;
+      programs.bash.enable = true;
 
-      # User Wide Configuration
       programs.git = {
         enable = true;
         # userName = "";
         # userEmail = "";
       };
-
-      programs.bash.enable = true;
 
       programs.zsh = {
         enable = true;
@@ -28,7 +24,6 @@
         };
       };
 
-      # XDG user directories
       xdg.userDirs = {
         enable = true;
         createDirectories = true;

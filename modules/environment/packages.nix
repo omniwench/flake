@@ -9,6 +9,5 @@
         sops
         age
       ];
-      programs.xfconf.enable = true;
     };
 }

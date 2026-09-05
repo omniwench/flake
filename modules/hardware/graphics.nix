@@ -6,9 +6,7 @@
         enable = true;
         enable32Bit = true;
       };
-
       services.xserver.videoDrivers = [ "nvidia" ];
-
       hardware.nvidia = {
         package = config.boot.kernelPackages.nvidiaPackages.mkDriver {
           version = "595.91.07";
@@ -18,12 +16,11 @@
           settingsSha256 = "sha256-QzT8Cw1luuZGP9DUje3HN/0ngiayqHURj+bqPsxlJ5w=";
           persistencedSha256 = "sha256-3JQBaNmkwxvCXv9q8aHKas6VZM/JjLsuilC2t7ET0u0=";
         };
-        open = true; # NVIDIA open kernel module
+        open = true;
         modesetting.enable = true;
         nvidiaSettings = true;
         powerManagement.enable = true;
       };
-
       environment.systemPackages = [
         pkgs.btop
       ];

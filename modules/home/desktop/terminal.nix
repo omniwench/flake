@@ -12,7 +12,7 @@
       programs.ghostty = {
         enable = true;
         settings = {
-          font-family = "Hack Nerd Font";
+          font-family = "FiraCode Nerd Font";
           font-size = 12;
           background-opacity = 0.80;
           background-blur = true;
