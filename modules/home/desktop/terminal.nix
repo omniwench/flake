@@ -2,11 +2,9 @@
   flake.modules.homeManager.terminal =
     { ... }:
     let
-      shade1 = builtins.fromJSON ''"\u2591"''; # ░
-      shade2 = builtins.fromJSON ''"\u2592"''; # ▒
-      shade3 = builtins.fromJSON ''"\u2593"''; # ▓
-      chevron = builtins.fromJSON ''"\ue0b0"''; # (powerline right triangle)
-      nixos = builtins.fromJSON ''"\uf313"''; # (Nerd Font NixOS logo)
+      chevron = builtins.fromJSON ''"\ue0b0"''; # (powerline sharp right divider)
+      roundLeft = builtins.fromJSON ''"\ue0b6"''; # (powerline left round cap)
+      roundRight = builtins.fromJSON ''"\ue0b4"''; # (powerline right round cap)
     in
     {
       programs.ghostty = {
@@ -53,8 +51,15 @@
         settings = {
           "$schema" = "https://starship.rs/config-schema.json";
           format = ''
-            [${shade1}${shade2}${shade3}](#0d0d0d)$os[${chevron}](bg:#f2f2f2 fg:#0d0d0d)$directory[${chevron}](fg:#f2f2f2 bg:#fabf7d)$git_branch$git_status[${chevron}](fg:#fabf7d bg:#0d0d0d)$nodejs$bun$rust$golang$php[${chevron}](fg:#0d0d0d bg:#f2f2f2)$time[${chevron}](fg:#f2f2f2)
+            [${roundLeft}](fg:#262626)$username[${chevron}](bg:#f2f2f2 fg:#262626)$directory[${chevron}](fg:#f2f2f2 bg:#fabf7d)$git_status[${chevron}](fg:#fabf7d bg:#262626)$nodejs$bun$rust$golang$php[${chevron}](fg:#262626 bg:#f2f2f2)$time[${roundRight}](fg:#f2f2f2)
             $character'';
+          username = {
+            style_user = "fg:#f2f2f2 bg:#262626";
+            style_root = "fg:#ff4d4d bg:#262626";
+            format = "[$user ]($style)";
+            show_always = true;
+            disabled = false;
+          };
           directory = {
             style = "fg:#0d0d0d bg:#f2f2f2";
             format = "[ $path ]($style)";
@@ -67,75 +72,40 @@
             "Music" = " ";
             "Pictures" = " ";
           };
-          git_branch = {
-            symbol = "";
-            style = "bg:#fabf7d";
-            format = "[[ $symbol $branch ](fg:#0d0d0d bg:#fabf7d)]($style)";
-          };
           git_status = {
             style = "bg:#fabf7d";
-            format = "[[($all_status$ahead_behind )](fg:#0d0d0d bg:#fabf7d)]($style)";
+            format = "[[ ($all_status$ahead_behind )](fg:#0d0d0d bg:#fabf7d)]($style)";
           };
           nodejs = {
             symbol = "";
-            style = "bg:#0d0d0d";
-            format = "[[ $symbol ($version) ](fg:#f2f2f2 bg:#0d0d0d)]($style)";
+            style = "bg:#262626";
+            format = "[[ $symbol($version) ](fg:#f2f2f2 bg:#262626)]($style)";
           };
           bun = {
             symbol = "";
-            style = "bg:#0d0d0d";
-            format = "[[ $symbol ($version) ](fg:#f2f2f2 bg:#0d0d0d)]($style)";
+            style = "bg:#262626";
+            format = "[[ $symbol($version) ](fg:#f2f2f2 bg:#262626)]($style)";
           };
           rust = {
             symbol = "";
-            style = "bg:#0d0d0d";
-            format = "[[ $symbol ($version) ](fg:#f2f2f2 bg:#0d0d0d)]($style)";
+            style = "bg:#262626";
+            format = "[[ $symbol($version) ](fg:#f2f2f2 bg:#262626)]($style)";
           };
           golang = {
             symbol = "";
-            style = "bg:#0d0d0d";
-            format = "[[ $symbol ($version) ](fg:#f2f2f2 bg:#0d0d0d)]($style)";
+            style = "bg:#262626";
+            format = "[[ $symbol($version) ](fg:#f2f2f2 bg:#262626)]($style)";
           };
           php = {
             symbol = "";
-            style = "bg:#0d0d0d";
-            format = "[[ $symbol ($version) ](fg:#f2f2f2 bg:#0d0d0d)]($style)";
+            style = "bg:#262626";
+            format = "[[ $symbol($version) ](fg:#f2f2f2 bg:#262626)]($style)";
           };
           time = {
             disabled = false;
             time_format = "%R";
             style = "bg:#f2f2f2";
-            format = "[[  $time ](fg:#0d0d0d bg:#f2f2f2)]($style)";
-          };
-          os = {
-            style = "bg:#0d0d0d fg:#ffffff";
-            format = "[ $symbol ]($style)";
-            disabled = false;
-          };
-          os.symbols = {
-            NixOS = nixos;
-            Windows = "󰍲";
-            Ubuntu = "󰕈";
-            SUSE = "";
-            Raspbian = "󰐿";
-            Mint = "󰣭";
-            Macos = "󰀵";
-            Manjaro = "";
-            Linux = "󰌽";
-            Gentoo = "󰣨";
-            Fedora = "󰣛";
-            Alpine = "";
-            Amazon = "";
-            Android = "";
-            AOSC = "";
-            Arch = "󰣇";
-            Artix = "󰣇";
-            EndeavourOS = "";
-            CentOS = "";
-            Debian = "󰣚";
-            Redhat = "󱄛";
-            RedHatEnterprise = "󱄛";
-            Pop = "";
+            format = "[[ $time](fg:#0d0d0d bg:#f2f2f2)]($style)";
           };
           character = {
             success_symbol = "[❯](bold #fabf7d)";

@@ -18,10 +18,11 @@
       programs.zsh = {
         enable = true;
         shellAliases = {
-          gc = "sudo nix-collect-garbage -d";
-          rebuild = "sudo snapper -c root create --description 'pre-rebuild' && sudo nixos-rebuild switch --flake .#$(hostname)";
-          nixcd = "cd /home/omniwench/nixos-dotfiles";
+          gc = "nh clean all --keep-since 14d --keep 10";
+          rebuild = "sudo snapper -c root create --description 'pre-rebuild' && nh os switch";
+          nixcd = "cd /home/omniwench/flake";
         };
+        initContent = "fastfetch";
       };
 
       xdg.userDirs = {

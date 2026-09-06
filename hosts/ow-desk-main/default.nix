@@ -74,6 +74,7 @@ in
             browser
             terminal
             helix
+            fastfetch
             gaming
             streaming
             goxlr

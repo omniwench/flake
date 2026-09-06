@@ -16,7 +16,7 @@
 
       programs.nh = {
         enable = true;
-        flake = "/home/omniwench/nixos-dotfiles";
+        flake = "/home/omniwench/flake";
         clean = {
           enable = true;
           extraArgs = "--keep-since 14d --keep 10";
