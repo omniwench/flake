@@ -13,7 +13,6 @@
       ];
       nix.optimise.automatic = true;
       boot.loader.systemd-boot.configurationLimit = 10;
-
       programs.nh = {
         enable = true;
         flake = "/home/omniwench/flake";
@@ -22,7 +21,12 @@
           extraArgs = "--keep-since 14d --keep 10";
         };
       };
-
-      environment.systemPackages = [ pkgs.nix-output-monitor ];
+      environment.systemPackages = with pkgs; [
+        nix-output-monitor
+        statix
+        deadnix
+        nixfmt-rfc-style
+        nix-tree
+      ];
     };
 }

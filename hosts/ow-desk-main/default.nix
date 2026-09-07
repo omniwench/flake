@@ -55,30 +55,34 @@ in
       backup
       gaming
       dualsense
+
     ])
     ++ [
       {
-        home-manager.useGlobalPkgs = true;
-        home-manager.useUserPackages = true;
-        home-manager.extraSpecialArgs = { inherit inputs; };
-        home-manager.users.omniwench = {
-          imports = with config.flake.modules.homeManager; [
-            identity
-            niri
-            noctalia
-            cursor
-            clipboard
-            filemanager
-            polkit
-            apps
-            browser
-            terminal
-            helix
-            fastfetch
-            gaming
-            streaming
-            goxlr
-          ];
+        home-manager = {
+          useGlobalPkgs = true;
+          useUserPackages = true;
+          extraSpecialArgs = { inherit inputs; };
+          users.omniwench = {
+            imports = with config.flake.modules.homeManager; [
+              identity
+              cli-tools
+              terminal
+              helix
+              fastfetch
+              niri
+              noctalia
+              cursor
+              clipboard
+              filemanager
+              polkit
+              apps
+              browser
+              gaming
+              streaming
+              goxlr
+            ];
+          };
         };
       }
     ];

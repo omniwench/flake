@@ -3,17 +3,9 @@
     { pkgs, ... }:
     {
       home.packages = with pkgs; [
-        # App Packages
         spotify
         obsidian
         qbittorrent
-
-        # Shell Packages
-        tmux
-        nil
-        restic
-        file
-        tree
       ];
 
       xdg.desktopEntries.obsidian = {

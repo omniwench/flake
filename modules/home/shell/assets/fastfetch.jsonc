@@ -3,8 +3,8 @@
 
   "logo": {
     "type": "builtin",
-    "source": "nixos_small",
-    "padding": { "top": 2, "left": 2 },
+    "source": "nixos",
+    "padding": { "top": 1, "left": 2 },
     "color": {
       "1": "38;2;250;191;125",
       "2": "37"
@@ -15,7 +15,7 @@
     "separator": "",
     "key": { "width": 0 },
     "constants": [
-      "  >  "
+      " >  "
     ],
     "color": {
       "keys": "38;2;250;191;125",

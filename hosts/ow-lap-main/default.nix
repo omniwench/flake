@@ -13,19 +13,16 @@ in
     ++ (with config.flake.modules.nixos; [
       ow-lap-main-configuration
       ow-lap-main-hardware
-
       # Boot & core system
       boot
       users
       secrets
       network
-
       # Hardware
       graphics-laptop
       storage-laptop
       snapper
       bluetooth
-
       # System behavior
       power
       logging
@@ -33,21 +30,18 @@ in
       hardening
       kernel-hardening
       apparmor
-
       # Environment
       nix
       locale
       shell
       fonts
       packages
-
       # Desktop session
       desktop-session
       niri
       greeter
       portals
       audio
-
       # Services / opt-in features
       vpn
       deluge
@@ -55,24 +49,28 @@ in
     ])
     ++ [
       {
-        home-manager.useGlobalPkgs = true;
-        home-manager.useUserPackages = true;
-        home-manager.extraSpecialArgs = { inherit inputs; };
-        home-manager.users.omniwench = {
-          imports = with config.flake.modules.homeManager; [
-            identity
-            niri
-            noctalia
-            cursor
-            clipboard
-            filemanager
-            polkit
-            apps
-            browser
-            terminal
-            helix
-            gaming
-          ];
+        home-manager = {
+          useGlobalPkgs = true;
+          useUserPackages = true;
+          extraSpecialArgs = { inherit inputs; };
+          users.omniwench = {
+            imports = with config.flake.modules.homeManager; [
+              identity
+              cli-tools
+              terminal
+              helix
+              fastfetch
+              niri
+              noctalia
+              cursor
+              clipboard
+              filemanager
+              polkit
+              apps
+              browser
+              gaming
+            ];
+          };
         };
       }
     ];
