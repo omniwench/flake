@@ -82,6 +82,7 @@ in
               streaming
               goxlr
             ];
+            niri-host.outputsFile = ../../modules/home/desktop/assets/niri-outputs-desktop.kdl;
           };
         };
       }

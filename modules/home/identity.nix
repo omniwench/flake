@@ -1,6 +1,6 @@
 {
   flake.modules.homeManager.identity =
-    { config, pkgs, ... }:
+    { config, ... }:
     {
       home.username = "omniwench";
       home.homeDirectory = "/home/omniwench";

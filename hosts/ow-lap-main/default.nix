@@ -70,6 +70,7 @@ in
               browser
               gaming
             ];
+            niri-host.outputsFile = ../../modules/home/desktop/assets/niri-outputs-laptop.kdl;
           };
         };
       }

@@ -1,7 +1,6 @@
 {
   flake.modules.homeManager.noctalia =
     {
-      pkgs,
       inputs,
       config,
       ...

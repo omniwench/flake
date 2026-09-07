@@ -16,14 +16,6 @@ input {
     focus-follows-mouse max-scroll-amount="0%"
     disable-power-key-handling
 }
-output "HDMI-A-1" {
-    mode "1920x1080@239.964"
-    position x=0 y=0
-}
-output "DP-1" {
-    mode "1920x1080@239.964"
-    position x=1920 y=0
-}
 prefer-no-csd
 layout {
     gaps 0
@@ -51,36 +43,6 @@ hotkey-overlay {
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 animations {
 }
-workspace "browser" {
-    open-on-output "HDMI-A-1"
-}
-workspace "chat" {
-    open-on-output "HDMI-A-1"
-}
-workspace "steam" {
-    open-on-output "DP-1"
-}
-window-rule {
-    match app-id="firefox"
-    open-on-workspace "browser"
-    open-maximized true
-}
-window-rule {
-    match app-id="vesktop"
-    open-on-workspace "chat"
-    open-maximized true
-}
-window-rule {
-    match app-id="steam"
-    open-on-workspace "steam"
-}
-window-rule {
-    match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
-    open-on-workspace "steam"
-    open-floating true
-    open-focused false
-    default-floating-position x=10 y=10 relative-to="bottom-right"
-}
 window-rule {
     match app-id=r#"^org\.wezfurlong\.wezterm$"#
     default-column-width {}
@@ -95,11 +57,6 @@ window-rule {
     background-effect {
         blur true
     }
-}
-window-rule {
-    match app-id="ffxiv_dx11.exe"
-    open-floating true
-    open-on-output "DP-1"
 }
 binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
