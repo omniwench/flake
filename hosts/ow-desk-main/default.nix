@@ -51,6 +51,7 @@ in
       # Services / opt-in features
       vpn
       deluge
+      ollama
       goxlr
       backup
       gaming
@@ -81,6 +82,7 @@ in
               gaming
               streaming
               goxlr
+              pi-agent
             ];
             niri-host.outputsFile = ../../modules/home/desktop/assets/niri-outputs-desktop.kdl;
           };

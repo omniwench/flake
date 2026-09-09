@@ -21,6 +21,7 @@
           gc = "nh clean all --keep-since 14d --keep 10";
           rebuild = "sudo snapper -c root create --description 'pre-rebuild' && nh os switch";
           nixcd = "cd /home/omniwench/flake";
+          study = "cd ~/Documents/Learning && pi";
         };
         initContent = "fastfetch";
       };
