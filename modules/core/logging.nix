@@ -3,7 +3,7 @@
     { ... }:
     {
       services.journald.extraConfig = ''
-        SystemMaxUses=500M
+        SystemMaxUse=500M
         Compress=yes
         MaxRetentionSec=30day
       '';

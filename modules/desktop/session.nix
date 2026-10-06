@@ -9,10 +9,10 @@
       environment.systemPackages = with pkgs; [
         dconf
         udisks2
-        gvfs
       ];
       programs.dconf.enable = true;
       services.udisks2.enable = true;
+      services.gvfs.enable = true;
 
       environment.sessionVariables = {
         NIXOS_OZONE_WL = "1";

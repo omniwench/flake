@@ -83,6 +83,7 @@ in
               streaming
               goxlr
               pi-agent
+              learning
             ];
             niri-host.outputsFile = ../../modules/home/desktop/assets/niri-outputs-desktop.kdl;
           };
