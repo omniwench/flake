@@ -1,22 +1,22 @@
-output "HDMI-A-1" {
+output "HDMI-A-2" {
     mode "1920x1080@239.964"
     position x=0 y=0
 }
-output "DP-1" {
+output "DP-2" {
     mode "1920x1080@239.964"
     position x=1920 y=0
 }
 workspace "browser" {
-    open-on-output "HDMI-A-1"
+    open-on-output "HDMI-A-2"
 }
 workspace "chat" {
-    open-on-output "HDMI-A-1"
+    open-on-output "HDMI-A-2"
 }
 workspace "steam" {
-    open-on-output "DP-1"
+    open-on-output "DP-2"
 }
 workspace "study" {
-    open-on-output "DP-1"
+    open-on-output "DP-2"
 }
 window-rule {
     match app-id="firefox"
@@ -42,5 +42,5 @@ window-rule {
 window-rule {
     match app-id="ffxiv_dx11.exe"
     open-floating true
-    open-on-output "DP-1"
+    open-on-output "DP-2"
 }

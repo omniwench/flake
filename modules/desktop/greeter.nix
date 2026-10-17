@@ -7,7 +7,7 @@
         enable = true;
         settings = {
           output = {
-            name = "DP-1";
+            name = "DP-2";
           };
           cursor = {
             theme = "phinger-cursors-dark";

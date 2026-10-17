@@ -1,10 +1,11 @@
 {
-  flake.modules.homeManager.gaming =
+  flake.modules.nixos.graphics-desktop =
     { pkgs, ... }:
     {
-      home.packages = with pkgs; [
-        prismlauncher
-        xivlauncher
-      ];
+      hardware.graphics = {
+        enable = true;
+        enable32Bit = true; # Steam/Proton
+      };
+      environment.systemPackages = [ pkgs.btop ];
     };
 }

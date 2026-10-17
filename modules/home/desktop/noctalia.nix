@@ -28,7 +28,7 @@
           };
 
           lockscreen = {
-            monitors = [ "DP-1" ];
+            monitors = [ "DP-2" ];
           };
 
           widget.launcher = {
@@ -97,8 +97,8 @@
             enabled = true;
             directory = "${config.home.homeDirectory}/Pictures/Walls";
             default.path = "${config.home.homeDirectory}/Pictures/Walls/wallhaven-6lkdmq.jpg";
-            monitors."DP-1".path = "${config.home.homeDirectory}/Pictures/Walls/wallhaven-6lkdmq.jpg";
-            monitors."HDMI-A-1".path = "${config.home.homeDirectory}/Pictures/Walls/wallhaven-6lkdmq.jpg";
+            monitors."DP-2".path = "${config.home.homeDirectory}/Pictures/Walls/wallhaven-6lkdmq.jpg";
+            monitors."HDMI-A-2".path = "${config.home.homeDirectory}/Pictures/Walls/wallhaven-6lkdmq.jpg";
           };
 
           widget = {
