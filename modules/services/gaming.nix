@@ -20,5 +20,28 @@
         vulkan-tools
         heroic
       ];
+      networking.firewall = {
+        allowedTCPPorts = [
+          27015
+          27036
+        ];
+        allowedTCPPortRanges = [
+          {
+            from = 6695;
+            to = 6699;
+          }
+        ];
+        allowedUDPPorts = [
+          4950
+          4955
+          27015
+        ];
+        allowedUDPPortRanges = [
+          {
+            from = 27031;
+            to = 27036;
+          }
+        ];
+      };
     };
 }
