@@ -6,6 +6,11 @@
         spotify
         obsidian
         qbittorrent
+        discord
+        loupe
+        libreoffice-fresh
+        hunspell
+        hunspellDicts.en_AU
       ];
 
       xdg.desktopEntries.obsidian = {
