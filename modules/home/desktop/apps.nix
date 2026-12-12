@@ -1,12 +1,18 @@
 {
   flake.modules.homeManager.apps =
-    { pkgs, ... }:
+    { pkgs, inputs, ... }:
+    let
+      unstable = import inputs.nixpkgs-unstable {
+        system = pkgs.stdenv.hostPlatform.system;
+        config.allowUnfree = true;
+      };
+    in
     {
       home.packages = with pkgs; [
         spotify
         obsidian
         qbittorrent
-        discord
+        (unstable.discord.override { withVencord = true; })
         loupe
         libreoffice-fresh
         hunspell
@@ -20,14 +26,6 @@
         icon = "obsidian";
         type = "Application";
         categories = [ "Office" ];
-      };
-
-      programs.vesktop = {
-        enable = true;
-        vencord.settings = {
-          autoUpdate = true;
-          autoUpdateNotification = true;
-        };
       };
 
       xdg.mimeApps = {
