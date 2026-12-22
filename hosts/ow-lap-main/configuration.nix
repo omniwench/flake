@@ -7,7 +7,6 @@
 
       deluge-host = {
         downloadLocation = "/home/omniwench/Downloads/Torrents";
-        vpnInterface = "0.0.0.0"; # TODO: confirm actual IVPN tunnel IP once connected
       };
     };
 }

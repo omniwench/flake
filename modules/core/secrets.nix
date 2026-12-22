@@ -12,8 +12,9 @@
           owner = "omniwench";
         };
         secrets.deluge_auth = {
-          owner = "omniwench";
-          mode = "0600";
+          owner = "deluge";
+          group = "deluge";
+          mode = "0400";
           restartUnits = [ "deluged.service" ];
         };
       };
