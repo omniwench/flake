@@ -47,6 +47,7 @@ in
       greeter
       portals
       audio
+      audio-goxlr
 
       # Services / opt-in features
       vpn

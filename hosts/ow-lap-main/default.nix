@@ -49,6 +49,7 @@ in
     ])
     ++ [
       {
+        greeterOutput = "eDP-1";
         home-manager = {
           useGlobalPkgs = true;
           useUserPackages = true;
@@ -71,6 +72,7 @@ in
               gaming
             ];
             niri-host.outputsFile = ../../modules/home/desktop/assets/niri-outputs-laptop.kdl;
+            programs.noctalia.settings.lockscreen.monitors = [ "eDP-1" ];
           };
         };
       }
